@@ -1,0 +1,72 @@
+import { useState, useMemo } from 'react'
+import { motion } from 'framer-motion'
+import { doctors, doctorCategories } from '../data/doctors.js'
+import DoctorCard from './DoctorCard.jsx'
+
+export default function DoctorsGrid() {
+  const [active, setActive] = useState('All')
+  const filtered = useMemo(
+    () => (active === 'All' ? doctors : doctors.filter((d) => d.category === active)),
+    [active]
+  )
+
+  return (
+    <section className="section">
+      <div className="container-narrow">
+        {/* Filter pills */}
+        <motion.div
+          initial={{ opacity: 0, y: 14 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="flex flex-wrap items-center gap-2 mb-12"
+        >
+          <span className="font-label uppercase tracking-[0.35em] text-[10px] text-ink/55 mr-3">
+            Filter
+          </span>
+          {doctorCategories.map((c) => {
+            const isActive = active === c
+            return (
+              <button
+                key={c}
+                onClick={() => setActive(active === c ? 'All' : c)}
+                className={`px-4 py-2 rounded-full text-sm tracking-wide transition-all ${
+                  isActive
+                    ? 'bg-primary text-white shadow-soft'
+                    : 'bg-white border border-black/[0.08] text-ink/70 hover:border-primary/40 hover:text-primary'
+                }`}
+              >
+                {c}
+              </button>
+            )
+          })}
+        </motion.div>
+
+        <motion.div
+          key={active}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.4 }}
+          className="grid md:grid-cols-2 gap-7"
+        >
+          {filtered.map((d, i) => (
+            <DoctorCard key={d.id} doctor={d} index={i} />
+          ))}
+        </motion.div>
+
+        {/* Footnote */}
+        <p className="mt-12 text-xs text-ink/50 leading-relaxed">
+          <sup className="text-accent">*</sup> Consultation timings may
+          occasionally vary based on doctor availability. Please confirm by calling{' '}
+          <a
+            href="tel:+918668190464"
+            className="text-primary border-b border-accent/40 hover:text-accent"
+          >
+            8668190464 / 8489449900
+          </a>
+          .
+        </p>
+      </div>
+    </section>
+  )
+}

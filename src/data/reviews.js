@@ -1,0 +1,98 @@
+export const reviews = [
+  {
+    name: 'Priya Lakshmi',
+    rating: 5,
+    date: '2 weeks ago',
+    text: 'Dr. Gayathiri is an exceptional doctor. Her gentle and caring nature makes patients feel relaxed and hopeful. We are forever grateful for the way she handled our journey.',
+    isLocalGuide: true,
+  },
+  {
+    name: 'Karthik Subramanian',
+    rating: 5,
+    date: '1 month ago',
+    text: 'After 4 years of trying, we finally received the good news here. The whole team is supportive, the clinic is spotless and Dr. Gayathiri explains every step patiently.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Anitha Ravi',
+    rating: 5,
+    date: '1 month ago',
+    text: 'Best fertility hospital in Melur. Affordable treatment without compromising on quality. They genuinely care about the patient, not just the procedure.',
+    isLocalGuide: true,
+  },
+  {
+    name: 'Rajesh Kumar',
+    rating: 4,
+    date: '2 months ago',
+    text: 'Highly professional environment and very transparent about cost and procedures. The 24-hour availability gives so much peace of mind during emergencies.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Meenakshi Devi',
+    rating: 5,
+    date: '3 months ago',
+    text: 'I felt heard for the first time after years of clinics. Dr. Gayathiri took the time to understand my history before prescribing anything. Hospital is calm and dignified.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Vignesh M',
+    rating: 5,
+    date: '3 months ago',
+    text: 'We came here on a friend\'s recommendation. The IUI worked on the second cycle. The orthopedic clinic for ₹100 is also a wonderful community initiative.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Saranya P',
+    rating: 5,
+    date: '4 months ago',
+    text: 'The nurses are kind, the doctor is sincere, and the entire team made my IVF journey emotionally bearable. They never rush a consultation.',
+    isLocalGuide: true,
+  },
+  {
+    name: 'Bharath Kannan',
+    rating: 5,
+    date: '5 months ago',
+    text: 'Beautifully kept hospital with truly compassionate staff. We were treated like family from day one. Cannot recommend Dr. Gayathiri enough.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Lakshmi Narayanan',
+    rating: 4,
+    date: '6 months ago',
+    text: 'Trustworthy fertility specialist in the Melur region. Clean facilities and the doctor never pushes unnecessary tests or procedures.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Divya R',
+    rating: 5,
+    date: '7 months ago',
+    text: 'I had a complicated laparoscopic surgery here. Recovery was smooth and the post-op counselling helped me a lot. So thankful for this place.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Sundar Murugan',
+    rating: 5,
+    date: '8 months ago',
+    text: 'Our prenatal care experience was wonderful. Every scan, every visit felt personal. Dr. Gayathiri remembers every detail about her patients.',
+    isLocalGuide: true,
+  },
+  {
+    name: 'Kavitha S',
+    rating: 5,
+    date: '10 months ago',
+    text: 'I appreciate how the hospital balances modern treatment with the warmth of a small clinic. Hope truly begins here.',
+    isLocalGuide: false,
+  },
+  {
+    name: 'Mohan Raj',
+    rating: 5,
+    date: '1 year ago',
+    text: 'Excellent doctor, ethical practice and very reasonable pricing. They guided us patiently through three years of consultations until we conceived.',
+    isLocalGuide: false,
+  },
+]
+
+export const reviewSummary = {
+  average: 4.8,
+  total: 13,
+}

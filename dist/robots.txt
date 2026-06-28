@@ -1,0 +1,25 @@
+# Selviram Hospitals · Melur, Madurai, Tamil Nadu
+# https://www.selviramhospitals.in
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+# Allow major AI search crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://www.selviramhospitals.in/sitemap.xml
