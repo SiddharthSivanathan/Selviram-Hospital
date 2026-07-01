@@ -31,7 +31,7 @@ export default function About() {
         eyebrow="Our Story · Est. 1996"
         title="Where small-town care"
         highlight="became serious medicine."
-        description="The eleven-year story of Selviram Hospitals — from a single fertility consulting room in Melur to South Tamil Nadu's most quietly ambitious multi-specialty hospital."
+        description="The story of Selviram Hospitals — from a single consultancy in Melur to a trusted multi-specialty hospital serving families across the region."
       />
 
       {/* 01 — Brief intro band */}
@@ -82,7 +82,7 @@ export default function About() {
             <div aria-hidden className="absolute -top-32 -right-20 w-96 h-96 rounded-full bg-accent/15 blur-3xl" />
             <span className="eyebrow !text-accent">A Personal Invitation</span>
             <h2 className="display-h2 mt-4">
-              Eleven years on, the answer is still <em className="italic text-accent font-medium">"come in, we'll listen."</em>
+              Three decades on, the answer is still <em className="italic text-accent font-medium">"come in, we'll listen."</em>
             </h2>
             <p className="mt-6 max-w-xl mx-auto text-white/75 leading-relaxed">
               Whether it's a routine consult, a complex second opinion, or a midnight emergency — our door, and our phone, are always open.

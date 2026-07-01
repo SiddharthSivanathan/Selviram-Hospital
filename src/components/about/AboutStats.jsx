@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion'
 
 const stats = [
-  { value: '11', sup: '', label: 'Years of Care', sub: 'Established 1996' },
-  { value: '12', sup: '', label: 'Senior Specialists', sub: 'Across 11 disciplines' },
-  { value: '24', sup: '/7', label: 'Always Open', sub: 'Emergency reception' },
-  { value: '4.8', sup: '★', label: 'Google Rating', sub: '13 verified families' },
+  { value: '30+', sup: '', label: 'Years of Care', sub: 'Serving Since 1996' },
+  { value: 'Expert', sup: '', label: 'Medical Team', sub: 'Comprehensive Healthcare Services' },
+  { value: '24×7', sup: '', label: 'Emergency Care', sub: 'Emergency, ICU & Inpatient Services' },
+  { value: 'Google', sup: '', label: 'Patient Reviews', sub: 'Based on Google Reviews' },
 ]
 
 export default function AboutStats() {
@@ -16,7 +16,7 @@ export default function AboutStats() {
       <div className="container-narrow relative">
         <div className="text-center mb-10">
           <span className="font-label uppercase tracking-[0.4em] text-[10px] text-accent">
-            Selviram, by the Numbers
+            Selviram Hospitals · By the Numbers
           </span>
         </div>
         <motion.div

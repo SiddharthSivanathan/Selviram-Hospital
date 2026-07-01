@@ -2,10 +2,10 @@ import { motion } from 'framer-motion'
 import { Calendar, MapPin, Stethoscope, ShieldCheck } from 'lucide-react'
 
 const pills = [
-  { icon: Calendar, label: 'Established 1996', sub: 'Eleven years of care' },
+  { icon: Calendar, label: 'Established 1996', sub: 'Serving Since 1996' },
   { icon: MapPin, label: 'Melur · Madurai District', sub: 'Tamil Nadu, India' },
-  { icon: Stethoscope, label: 'Multi-Specialty Hospital', sub: 'Twelve disciplines, one address' },
-  { icon: ShieldCheck, label: '24 Hours · Every Day', sub: 'Emergency & inpatient care' },
+  { icon: Stethoscope, label: 'Multi-Specialty Hospital', sub: 'Complete Healthcare Under One Roof' },
+  { icon: ShieldCheck, label: '24 Hours · Every Day', sub: 'Emergency & Inpatient Care' },
 ]
 
 export default function BriefIntro() {
@@ -46,7 +46,7 @@ export default function BriefIntro() {
               As trust grew, the institution grew with it. Operation theatres followed, then inpatient wards, then a 24-hour emergency reception. In-house diagnostics meant families no longer spent their evenings collecting reports from three different addresses. Senior consultants joined, one at a time, across <em className="italic">Orthopaedics, Cardiology, Neurology, Gastroenterology, Nephrology, General Surgery, ENT, Psychiatry, Obstetrics &amp; Gynaecology, Paediatrics and Anaesthesiology</em> — alongside our specialty wing, the <em className="italic">Diksha Fertility &amp; Laparoscopy Center</em>.
             </p>
             <p>
-              Today, Selviram Hospitals is a full multi-specialty hospital — twelve disciplines, dozens of consultants, a reception that does not close. Yet the way we work has not changed since the first room on the first floor. Decisions still begin with the patient. Estimates are still written down. Consultations are still unhurried.
+              Today, Selviram Hospitals is a full multi-specialty hospital — with a broad spectrum of specialties, experienced consultants and a reception that does not close. Yet the way we work has not changed since the first room on the first floor. Decisions still begin with the patient. Estimates are still written down. Consultations are still unhurried.
             </p>
             <p>
               Our commitment for the years ahead is the one we made on the first day: to bring complete, considered medical care closer to the families we serve, without ever letting the hospital outgrow the people inside it. That is what we mean by <em className="italic text-primary">Care You Deserve</em>.
