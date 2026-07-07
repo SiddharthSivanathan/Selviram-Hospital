@@ -29,6 +29,22 @@ const highlights = [
       'https://images.unsplash.com/photo-1580281657521-4c2fabe5ed24?auto=format&fit=crop&w=1200&q=80',
     badge: 'Precision reproductive services',
   },
+  {
+    title: 'Laparoscopic Surgery Centre',
+    description:
+      'Minimally invasive surgical procedures using advanced laparoscopic equipment, enabling faster recovery times and reduced hospital stays for complex procedures.',
+    image:
+      'https://images.unsplash.com/photo-1516627145497-ae6968895b2e?auto=format&fit=crop&w=1200&q=80',
+    badge: 'Minimally invasive care',
+  },
+  {
+    title: 'Cardiology & Cardiac Care Unit',
+    description:
+      'Comprehensive cardiac diagnostics and treatment with advanced monitoring systems, interventional procedures, and expert cardiologists providing specialized patient care.',
+    image:
+      'https://images.unsplash.com/photo-1579154204601-01d82fb6655a?auto=format&fit=crop&w=1200&q=80',
+    badge: 'Heart health excellence',
+  },
 ]
 
 const technologyGallery = [
@@ -53,31 +69,70 @@ export default function MedicalServicesSection() {
         />
 
         <div className="mt-16 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] items-center">
-          <div className="space-y-8">
-            <div className="max-w-xl">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.6 }}
+            className="space-y-8"
+          >
+            <motion.div
+              className="max-w-xl"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+            >
               <span className="eyebrow gold-divider">Featured facility</span>
               <h2 className="display-h2 mt-4 text-primary">{heroFeature.title}</h2>
               <p className="mt-6 text-ink/70 leading-relaxed text-lg">
                 {heroFeature.description}
               </p>
-            </div>
-            <div className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-3xl border border-black/[0.08] bg-white p-6 shadow-card">
+            </motion.div>
+            <motion.div
+              className="grid gap-4 sm:grid-cols-2"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+            >
+              <motion.div
+                className="rounded-3xl border border-black/[0.08] bg-white p-6 shadow-card"
+                whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(0,0,0,0.1)' }}
+                transition={{ duration: 0.3 }}
+              >
                 <p className="text-[0.8rem] uppercase tracking-[0.28em] text-accent font-semibold">Precision focus</p>
                 <p className="mt-3 text-ink/75 leading-relaxed">Real-time scan interpretation for fast treatment planning.</p>
-              </div>
-              <div className="rounded-3xl border border-black/[0.08] bg-white p-6 shadow-card">
+              </motion.div>
+              <motion.div
+                className="rounded-3xl border border-black/[0.08] bg-white p-6 shadow-card"
+                whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(0,0,0,0.1)' }}
+                transition={{ duration: 0.3 }}
+              >
                 <p className="text-[0.8rem] uppercase tracking-[0.28em] text-accent font-semibold">Rapid reporting</p>
                 <p className="mt-3 text-ink/75 leading-relaxed">Expert radiologists delivering actionable insights quickly.</p>
-              </div>
-            </div>
-            <div className="rounded-[2rem] bg-primary/5 border border-primary/10 px-6 py-5">
+              </motion.div>
+            </motion.div>
+            <motion.div
+              className="rounded-[2rem] bg-primary/5 border border-primary/10 px-6 py-5"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              whileHover={{ backgroundColor: 'rgba(20, 102, 120, 0.08)' }}
+            >
               <p className="text-sm uppercase tracking-[0.32em] text-accent font-semibold">Always available</p>
               <p className="mt-3 text-ink/75 text-base leading-relaxed">{heroFeature.stat}</p>
-            </div>
-          </div>
+            </motion.div>
+          </motion.div>
 
-          <div className="relative overflow-hidden rounded-[3rem] bg-slate-100 shadow-soft">
+          <motion.div
+            className="relative overflow-hidden rounded-[3rem] bg-slate-100 shadow-soft"
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.6 }}
+          >
             <img
               src={heroFeature.image}
               alt="CT scan unit"
@@ -89,44 +144,104 @@ export default function MedicalServicesSection() {
               <p className="text-sm uppercase tracking-[0.3em] text-accent font-semibold">Imaging technology</p>
               <p className="mt-2 text-lg text-primary font-semibold">High-resolution CT scanning</p>
             </div>
-          </div>
+          </motion.div>
         </div>
 
         <div className="mt-20 space-y-14">
           {highlights.map((item, index) => (
-            <div
+            <motion.div
               key={item.title}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.6, delay: index * 0.1 }}
               className={`grid gap-8 items-center ${index % 2 === 0 ? 'lg:grid-cols-[0.95fr_1.05fr]' : 'lg:grid-cols-[1.05fr_0.95fr]'} lg:items-center`}
             >
-              <div className={`${index % 2 === 0 ? '' : 'order-2 lg:order-none'}`}>
-                <div className="rounded-[2rem] overflow-hidden shadow-soft">
+              <motion.div
+                className={`${index % 2 === 0 ? '' : 'order-2 lg:order-none'}`}
+                whileHover={{ scale: 1.02 }}
+                transition={{ duration: 0.3 }}
+              >
+                <motion.div
+                  className="rounded-[2rem] overflow-hidden shadow-soft"
+                  whileHover={{ boxShadow: '0 30px 60px rgba(0,0,0,0.15)' }}
+                >
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full object-cover min-h-[340px]"
+                    className="w-full object-cover min-h-[340px] transition-transform duration-500 hover:scale-110"
                     loading="lazy"
                     decoding="async"
                   />
-                </div>
-              </div>
-              <div className="space-y-6">
-                <span className="eyebrow gold-divider">{item.badge}</span>
-                <h3 className="display-h3 text-primary">{item.title}</h3>
-                <p className="text-ink/70 leading-relaxed text-lg">{item.description}</p>
-                <Link
-                  to="/services"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-primary"
+                </motion.div>
+              </motion.div>
+              <motion.div
+                className="space-y-6"
+                initial={{ opacity: 0, x: index % 2 === 0 ? 20 : -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6, delay: index * 0.1 + 0.1 }}
+              >
+                <motion.span
+                  className="eyebrow gold-divider inline-block"
+                  initial={{ opacity: 0 }}
+                  whileInView={{ opacity: 1 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.5, delay: index * 0.1 + 0.2 }}
                 >
-                  Explore related care
-                  <Icons.ArrowUpRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
+                  {item.badge}
+                </motion.span>
+                <motion.h3
+                  className="display-h3 text-primary"
+                  initial={{ opacity: 0, y: 10 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.5, delay: index * 0.1 + 0.3 }}
+                >
+                  {item.title}
+                </motion.h3>
+                <motion.p
+                  className="text-ink/70 leading-relaxed text-lg"
+                  initial={{ opacity: 0 }}
+                  whileInView={{ opacity: 1 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.5, delay: index * 0.1 + 0.4 }}
+                >
+                  {item.description}
+                </motion.p>
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  whileInView={{ opacity: 1 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.5, delay: index * 0.1 + 0.5 }}
+                >
+                  <Link
+                    to="/services"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-primary"
+                  >
+                    Explore related care
+                    <Icons.ArrowUpRight className="w-4 h-4" />
+                  </Link>
+                </motion.div>
+              </motion.div>
+            </motion.div>
           ))}
         </div>
 
-        <div className="mt-20">
-          <div className="flex flex-wrap items-center justify-between gap-4">
+        <motion.div
+          className="mt-20"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.6 }}
+        >
+          <motion.div
+            className="flex flex-wrap items-center justify-between gap-4"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6 }}
+          >
             <div>
               <span className="eyebrow gold-divider">Clinical technology</span>
               <h3 className="display-h3 text-primary mt-4">Facility technology gallery</h3>
@@ -137,37 +252,56 @@ export default function MedicalServicesSection() {
             >
               View all services
             </Link>
-          </div>
+          </motion.div>
 
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+          <motion.div
+            className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-3"
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6, staggerChildren: 0.1 }}
+          >
             {technologyGallery.map((item) => (
               <motion.article
                 key={item.title}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, y: 24, scale: 0.95 }}
+                whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.55 }}
-                whileHover={{ y: -6 }}
-                className="group overflow-hidden rounded-[2rem] border border-black/[0.06] bg-white shadow-card"
+                whileHover={{ y: -8, scale: 1.02 }}
+                className="group overflow-hidden rounded-[2rem] border border-black/[0.06] bg-white shadow-card cursor-pointer"
               >
-                <div className="overflow-hidden h-64">
+                <motion.div
+                  className="overflow-hidden h-64"
+                  whileHover={{ scale: 1.1 }}
+                  transition={{ duration: 0.5 }}
+                >
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-full w-full object-cover transition-transform duration-700"
                     loading="lazy"
                     decoding="async"
                   />
-                </div>
-                <div className="p-6">
-                  <div className="inline-flex rounded-full bg-primary/[0.08] px-4 py-2 text-sm font-medium text-primary">
+                </motion.div>
+                <motion.div
+                  className="p-6"
+                  initial={{ opacity: 0 }}
+                  whileInView={{ opacity: 1 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.4 }}
+                >
+                  <motion.div
+                    className="inline-flex rounded-full bg-primary/[0.08] px-4 py-2 text-sm font-medium text-primary"
+                    whileHover={{ backgroundColor: 'rgba(20, 102, 120, 0.12)' }}
+                  >
                     {item.title}
-                  </div>
-                </div>
+                  </motion.div>
+                </motion.div>
               </motion.article>
             ))}
-          </div>
-        </div>
+          </motion.div>
+        </motion.div>
       </div>
     </section>
   )

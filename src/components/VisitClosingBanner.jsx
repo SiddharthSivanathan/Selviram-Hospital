@@ -17,14 +17,6 @@ export default function VisitClosingBanner() {
           <div aria-hidden className="absolute -top-40 -right-32 w-[34rem] h-[34rem] rounded-full bg-accent/15 blur-3xl" />
           <div aria-hidden className="absolute -bottom-32 -left-32 w-[26rem] h-[26rem] rounded-full bg-white/5 blur-3xl" />
 
-          {/* watermark serif */}
-          <span
-            aria-hidden
-            className="absolute right-6 -bottom-8 font-display text-[10rem] md:text-[16rem] leading-none text-white/[0.04] select-none"
-          >
-            Selviram
-          </span>
-
           <div className="relative grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7">
               <span className="eyebrow !text-accent">A Personal Invitation</span>

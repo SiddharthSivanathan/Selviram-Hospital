@@ -39,15 +39,6 @@ export default function HeroSection() {
         className="absolute -bottom-44 -left-32 w-[36rem] h-[36rem] rounded-full bg-primary/[0.07] blur-3xl"
       />
 
-      {/* Ghost word behind */}
-      <span
-        aria-hidden
-        className="pointer-events-none select-none absolute inset-x-0 top-[18%] text-center font-display italic text-ink/[0.045] leading-none whitespace-nowrap"
-        style={{ fontSize: 'clamp(12rem, 22vw, 24rem)' }}
-      >
-        selviram
-      </span>
-
       <div className="relative container-wide pt-12 md:pt-16">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left — editorial type */}
@@ -69,23 +60,23 @@ export default function HeroSection() {
                 initial={{ opacity: 0, y: 32 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.12, ease: [0.2, 0.7, 0.2, 1] }}
-                className="block"
+                className="inline"
               >
-                Where
+                Where{' '}
               </motion.span>
               <motion.span
                 initial={{ opacity: 0, y: 32 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.85, delay: 0.28, ease: [0.2, 0.7, 0.2, 1] }}
-                className="block italic font-medium text-accent -mt-2 md:-mt-3"
+                className="inline italic font-medium text-accent"
               >
-                hope
+                hope{' '}
               </motion.span>
               <motion.span
                 initial={{ opacity: 0, y: 32 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.85, delay: 0.44, ease: [0.2, 0.7, 0.2, 1] }}
-                className="block -mt-2 md:-mt-3"
+                className="inline"
               >
                 begins.
               </motion.span>
