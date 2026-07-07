@@ -100,7 +100,7 @@ export default function DoctorSpotlight() {
             ))}
           </div>
 
-          <div className="mt-9 flex flex-wrap gap-2.5">
+          <div className="mt-10 flex flex-wrap gap-2.5">
             {tags.map((t) => (
               <span
                 key={t}
@@ -112,9 +112,9 @@ export default function DoctorSpotlight() {
           </div>
 
           <div className="mt-10 flex flex-wrap gap-4">
-            <a href="tel:+918489449900" className="btn-gold">
-              Call 084894 49900
-            </a>
+            <Link to="/contact" className="btn-gold">
+              Contact Reception
+            </Link>
             <Link to="/about" className="inline-flex items-center gap-2 text-white/85 border-b border-white/30 pb-1 hover:text-accent hover:border-accent transition-colors">
               About Our Team
             </Link>

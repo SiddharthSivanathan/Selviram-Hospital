@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { MapPin, Phone, Mail, Clock, ArrowUpRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import PageHero from '../components/PageHero.jsx'
 import ContactForm from '../components/ContactForm.jsx'
 import SEO from '../seo/SEO.jsx'
@@ -15,9 +16,9 @@ const contactPoints = [
   {
     icon: Phone,
     title: 'Call',
-    line: '8668190464 / 8489449900',
-    href: 'tel:+918668190464',
-    action: 'Tap to Call',
+    line: 'Available via the navigation bar',
+    href: '/contact',
+    action: 'Contact Reception',
   },
   {
     icon: Mail,
@@ -78,7 +79,7 @@ export default function Contact() {
             {contactPoints.map((p, i) => (
               <motion.a
                 key={p.title}
-                href={p.href || '#'}
+                href={p.href || '/contact'}
                 target={p.href && p.href.startsWith('http') ? '_blank' : undefined}
                 rel="noreferrer"
                 initial={{ opacity: 0, x: 20 }}
@@ -121,12 +122,12 @@ export default function Contact() {
               294/301, Alagar Kovil Rd, Melur, Tamil Nadu 625106 · Open 24 Hours · Every day
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
-              <a href="tel:+918489449900" className="btn-gold">Call 084894 49900</a>
+              <Link to="/contact" className="btn-gold">Contact Reception</Link>
               <a
-                href="tel:+918668190464"
+                href="mailto:care@selviramhospitals.in"
                 className="inline-flex items-center gap-2 text-white/85 border-b border-white/30 pb-1 hover:text-accent hover:border-accent transition-colors"
               >
-                Or call 086681 90464
+                Or email care@selviramhospitals.in
               </a>
             </div>
           </div>

@@ -6,6 +6,7 @@ import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Services from './pages/Services.jsx'
+import MedicalServices from './pages/MedicalServices.jsx'
 import Doctors from './pages/Doctors.jsx'
 import Reviews from './pages/Reviews.jsx'
 import Contact from './pages/Contact.jsx'
@@ -29,7 +30,8 @@ export default function App() {
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
-            <Route path="/services" element={<Services />} />
+              <Route path="/services" element={<Services />} />
+            <Route path="/medical-services" element={<MedicalServices />} />
             <Route path="/doctors" element={<Doctors />} />
             <Route path="/reviews" element={<Reviews />} />
             <Route path="/contact" element={<Contact />} />

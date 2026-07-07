@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { MapPin, Phone, Clock, ArrowUpRight } from 'lucide-react'
 
 export default function LocationCTA() {
@@ -60,9 +61,9 @@ export default function LocationCTA() {
                   </span>
                   <div>
                     <div className="text-sm uppercase tracking-[0.2em] text-white/55">Phone</div>
-                    <a href="tel:+918668190464" className="font-display text-xl mt-0.5 hover:text-accent">
-                      8668190464 / 8489449900
-                    </a>
+                    <Link to="/contact" className="font-display text-xl mt-0.5 hover:text-accent">
+                      Contact Reception
+                    </Link>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">

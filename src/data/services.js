@@ -136,7 +136,7 @@ export const services = [
     whatToExpect: [
       'Triage within minutes of arrival',
       'On-call specialists across 11 disciplines',
-      'Ambulance dispatch · 084894 49900',
+      'Ambulance dispatch available on-site',
       'Direct transfer to ICU when required',
     ],
     icon: 'Siren',

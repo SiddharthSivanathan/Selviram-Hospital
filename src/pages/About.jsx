@@ -9,6 +9,7 @@ import MilestoneTimeline from '../components/about/MilestoneTimeline.jsx'
 import MissionVisionValues from '../components/about/MissionVisionValues.jsx'
 import AboutStats from '../components/about/AboutStats.jsx'
 import FutureGoals from '../components/about/FutureGoals.jsx'
+import BoardOfDirectors from '../components/about/BoardOfDirectors.jsx'
 
 const credentials = [
   'ISO 9001 Quality Management',
@@ -36,6 +37,9 @@ export default function About() {
 
       {/* 01 — Brief intro band */}
       <BriefIntro />
+
+      {/* Board of Directors */}
+      <BoardOfDirectors />
 
       {/* 02 — Milestone timeline */}
       <MilestoneTimeline />
@@ -75,30 +79,6 @@ export default function About() {
       {/* 05 — Future Goals */}
       <FutureGoals />
 
-      {/* Closing CTA */}
-      <section className="section">
-        <div className="container-narrow">
-          <div className="rounded-3xl bg-teal-gradient text-white p-10 md:p-16 text-center relative overflow-hidden">
-            <div aria-hidden className="absolute -top-32 -right-20 w-96 h-96 rounded-full bg-accent/15 blur-3xl" />
-            <span className="eyebrow !text-accent">A Personal Invitation</span>
-            <h2 className="display-h2 mt-4">
-              Three decades on, the answer is still <em className="italic text-accent font-medium">"come in, we'll listen."</em>
-            </h2>
-            <p className="mt-6 max-w-xl mx-auto text-white/75 leading-relaxed">
-              Whether it's a routine consult, a complex second opinion, or a midnight emergency — our door, and our phone, are always open.
-            </p>
-            <div className="mt-9 flex flex-wrap justify-center gap-4">
-              <a href="tel:+918489449900" className="btn-gold">Call 084894 49900</a>
-              <a
-                href="tel:+918668190464"
-                className="btn-ghost !border-white/30 !text-white hover:!bg-white hover:!text-primary"
-              >
-                Call 8668190464 / 8489449900
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
     </motion.div>
   )
 }

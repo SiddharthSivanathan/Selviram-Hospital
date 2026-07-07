@@ -1,5 +1,6 @@
 import { useState, useMemo } from 'react'
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { doctors, doctorCategories } from '../data/doctors.js'
 import DoctorCard from './DoctorCard.jsx'
 
@@ -58,12 +59,10 @@ export default function DoctorsGrid() {
         <p className="mt-12 text-xs text-ink/50 leading-relaxed">
           <sup className="text-accent">*</sup> Consultation timings may
           occasionally vary based on doctor availability. Please confirm by calling{' '}
-          <a
-            href="tel:+918668190464"
-            className="text-primary border-b border-accent/40 hover:text-accent"
-          >
-            8668190464 / 8489449900
-          </a>
+          . Please confirm by contacting our 24-hour reception via the
+          <Link to="/contact" className="text-primary border-b border-accent/40 hover:text-accent">
+            contact page
+          </Link>
           .
         </p>
       </div>

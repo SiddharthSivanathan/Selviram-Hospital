@@ -86,20 +86,20 @@ export default function DoctorCard({ doctor, index = 0, variant = 'standard' }) 
 
         {/* Actions */}
         <div className="mt-7 flex flex-wrap items-center gap-4">
-          <a
-            href="tel:+918489449900"
+          <Link
+            to="/contact"
             className="inline-flex items-center gap-2 rounded-full bg-primary text-white px-5 py-2.5 text-sm font-medium hover:bg-primary-600 hover:-translate-y-0.5 transition-all"
           >
             <Phone className="w-3.5 h-3.5" />
-            Call 084894 49900
-          </a>
-          <a
-            href="tel:+918668190464"
+            Contact Reception
+          </Link>
+          <Link
+            to="/contact"
             className="inline-flex items-center gap-2 text-primary text-sm border-b border-accent/40 pb-0.5 hover:text-accent transition-colors"
           >
             <Phone className="w-3.5 h-3.5" />
-            086681 90464
-          </a>
+            Request Callback
+          </Link>
         </div>
 
         {doctor.quote && (

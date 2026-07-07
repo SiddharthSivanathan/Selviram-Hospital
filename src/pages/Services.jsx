@@ -134,9 +134,9 @@ export default function Services() {
                 Book this Service <ArrowRight className="w-4 h-4" />
               </Link>
               <div className="mt-4 pt-4 border-t border-white/15">
-                <a href="tel:+918668190464" className="flex items-center gap-2 text-sm">
-                  <Phone className="w-4 h-4 text-accent" /> 8668190464 / 8489449900
-                </a>
+                <Link to="/contact" className="flex items-center gap-2 text-sm">
+                  <Phone className="w-4 h-4 text-accent" /> Contact our care team
+                </Link>
               </div>
             </div>
           </aside>

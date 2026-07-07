@@ -56,13 +56,9 @@ export default function VisitClosingBanner() {
                   </span>
                   <div>
                     <div className="text-[10px] uppercase tracking-[0.3em] text-white/55 font-medium">Direct Line · 24 / 7</div>
-                    <a
-                      href="tel:+918668190464"
-                      className="block font-body text-[15px] font-semibold text-white mt-1.5 hover:text-accent transition-colors tabular-nums tracking-wide"
-                      style={{ fontVariantNumeric: 'tabular-nums' }}
-                    >
-                      +91 86681 90464 &nbsp;·&nbsp; +91 84894 49900
-                    </a>
+                    <Link to="/contact" className="block font-body text-[15px] font-semibold text-white mt-1.5 hover:text-accent transition-colors tabular-nums tracking-wide">
+                      Contact Reception
+                    </Link>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
@@ -91,19 +87,19 @@ export default function VisitClosingBanner() {
                   Book a confidential consultation with Dr. Gayathiri — no referrals required.
                 </p>
                 <div className="mt-8 flex flex-col gap-3">
-                  <a
-                    href="tel:+918489449900"
+                  <Link
+                    to="/contact"
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-accent text-white px-7 py-4 font-medium hover:bg-accent-600 transition-colors group"
                   >
-                    Call 084894 49900
+                    Contact Reception
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-                  </a>
-                  <a
-                    href="tel:+918668190464"
+                  </Link>
+                  <Link
+                    to="/contact"
                     className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 text-white px-7 py-4 hover:bg-white hover:text-primary transition-colors"
                   >
-                    Or call 086681 90464
-                  </a>
+                    Request Callback
+                  </Link>
                 </div>
               </div>
             </div>

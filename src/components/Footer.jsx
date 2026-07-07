@@ -188,9 +188,9 @@ export default function Footer() {
             </li>
             <li className="flex gap-3 items-center">
               <Phone className="w-4 h-4 text-accent shrink-0" />
-              <a href="tel:+918668190464" className="text-white/80 hover:text-accent transition-colors text-[15px]">
-                8668190464 / 8489449900
-              </a>
+              <Link to="/contact" className="text-white/80 hover:text-accent transition-colors text-[15px]">
+                Contact Reception
+              </Link>
             </li>
             <li className="flex gap-3 items-center">
               <Mail className="w-4 h-4 text-accent shrink-0" />

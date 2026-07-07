@@ -30,10 +30,10 @@ export const SITE = {
     latitude: 10.0289,
     longitude: 78.3393,
   },
-  phone: '+918668190464',
-  phoneDisplay: '8668190464 / 8489449900',
-  // whatsapp removed — site is phone-call only
-  phoneSecondary: '+918668190464',
+  phone: '',
+  phoneDisplay: '',
+  // phone intentionally empty — canonical number shown only in navigation bar
+  phoneSecondary: '',
   email: 'care@selviramhospitals.in',
   openingHours: 'Mo-Su 00:00-23:59', // 24/7
   language: 'en-IN',
@@ -149,9 +149,9 @@ export const PAGES = {
     ],
   },
   '/contact': {
-    title: 'Contact Us · Call 084894 49900 | Selviram Hospitals, Melur',
+    title: 'Contact Us · Selviram Hospitals, Melur',
     description:
-      'Call 8668190464 / 8489449900 · Visit 294/301 Alagar Kovil Rd, Melur, Tamil Nadu 625106. Speak to our 24-hour reception for consultations and emergency care.',
+      'Visit 294/301 Alagar Kovil Rd, Melur, Tamil Nadu 625106. Speak to our 24-hour reception for consultations and emergency care.',
     keywords: [
       'contact Selviram Hospitals',
       'book appointment Melur hospital',

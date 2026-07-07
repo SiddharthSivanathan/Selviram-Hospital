@@ -174,4 +174,4 @@ export const doctors = [
 export const doctorCategories = ['Surgery', 'Medicine', 'Fertility']
 
 export const hospitalNote =
-  'A multi-specialty team at Selviram Hospitals, Melur · Single booking line · 8668190464 / 8489449900'
+  'A multi-specialty team at Selviram Hospitals, Melur · Single booking line'

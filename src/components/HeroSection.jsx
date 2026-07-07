@@ -125,17 +125,17 @@ export default function HeroSection() {
               transition={{ delay: 1.3, duration: 0.6 }}
               className="mt-11 flex flex-wrap items-center gap-5"
             >
-              <a href="tel:+918489449900" className="btn-primary group">
+              <Link to="/contact" className="btn-primary group">
                 <Phone className="w-4 h-4" />
-                Call 084894 49900
-              </a>
-              <a
-                href="tel:+918668190464"
+                Contact Reception
+              </Link>
+              <Link
+                to="/contact"
                 className="inline-flex items-center gap-2 text-primary border-b border-accent/40 pb-1 hover:text-accent transition-colors text-sm font-medium tracking-wide"
               >
                 <Phone className="w-3.5 h-3.5" />
-                or 086681 90464
-              </a>
+                Request Callback
+              </Link>
             </motion.div>
 
             {/* Bottom rating ribbon */}

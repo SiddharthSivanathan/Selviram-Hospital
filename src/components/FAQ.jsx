@@ -12,11 +12,11 @@ export const faqs = [
   },
   {
     q: 'Do you provide 24-hour emergency services?',
-    a: 'Yes. Selviram Hospitals is open 24 hours, 7 days a week — including weekends and holidays. For emergencies, call 8668190464 / 8489449900 at any hour and our on-call team will respond immediately.',
+    a: 'Yes. Selviram Hospitals is open 24 hours, 7 days a week — including weekends and holidays. For emergencies, contact our 24-hour reception via the contact page and our on-call team will respond immediately.',
   },
   {
     q: 'How do I reach Selviram Hospitals for a consultation?',
-    a: 'We do not take bookings through the website. The fastest way is to simply call 8668190464 / 8489449900 — our 24-hour reception will guide you. Walk-ins are welcome any time of day or night, and no referral is required.',
+    a: 'We do not take bookings through the website. The fastest way is to contact our 24-hour reception via the contact page — our team will guide you. Walk-ins are welcome any time of day or night, and no referral is required.',
   },
   {
     q: 'Where exactly is Selviram Hospitals located?',
@@ -28,7 +28,7 @@ export const faqs = [
   },
   {
     q: 'Do I need a referral to see Dr. Gayathiri?',
-    a: 'No — anyone can walk in or call us directly. Reach us at 8668190464 / 8489449900. Initial consultations are unhurried and confidential.',
+    a: 'No — anyone can walk in or contact our reception via the contact page. Initial consultations are unhurried and confidential.',
   },
   {
     q: 'What is the cost of treatment at Selviram?',
@@ -44,15 +44,15 @@ export const faqs = [
   },
   {
     q: 'Can I consult from outside Melur?',
-    a: 'Yes. Many of our families travel from Madurai city, Karaikudi, Sivagangai and beyond. Call us on 8668190464 / 8489449900 for a phone pre-consultation so your first in-person visit feels prepared and personal.',
+    a: 'Yes. Many of our families travel from Madurai city, Karaikudi, Sivagangai and beyond. Contact our reception via the contact page for a pre-consultation so your first in-person visit feels prepared and personal.',
   },
   {
     q: 'Do you accept health insurance?',
-    a: 'We accept most major Indian health insurance providers and assist patients with claims and pre-authorisation. Please call 8668190464 / 8489449900 with your policy details for confirmation.',
+    a: 'We accept most major Indian health insurance providers and assist patients with claims and pre-authorisation. Please contact reception via the contact page with your policy details for confirmation.',
   },
   {
     q: 'Is ambulance service available?',
-    a: 'Yes — emergency ambulance support is available 24 hours. Call 8668190464 / 8489449900 to dispatch and we will coordinate with you on the way.',
+    a: 'Yes — emergency ambulance support is available 24 hours. Contact reception via the contact page to request ambulance dispatch and we will coordinate with you on the way.',
   },
   {
     q: 'Do you offer IUI and IVF treatment?',
@@ -130,15 +130,15 @@ export default function FAQ() {
             align="left"
           />
           <p className="mt-6 text-ink/65 leading-relaxed">
-            Still wondering? We're just a phone call away.
+            Still wondering? Reach our 24-hour reception via the contact page.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Link to="/contact" className="btn-primary !py-3 !px-6 text-sm">
               Ask Us Anything
             </Link>
-            <a href="tel:+918668190464" className="btn-line text-sm">
-              8668190464 / 8489449900
-            </a>
+            <Link to="/contact" className="btn-line text-sm">
+              Contact Reception
+            </Link>
           </div>
         </div>
 
