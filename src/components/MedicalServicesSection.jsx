@@ -7,8 +7,7 @@ const heroFeature = {
   title: 'CT Scan & Imaging Centre',
   description:
     'Our advanced CT Scan and imaging facilities deliver fast, high-resolution diagnostics for precise care across neurology, cardiology and trauma. Every image is supported by experienced radiologists and modern 3D visualization tools.',
-  image:
-    'https://images.unsplash.com/photo-1512007268726-16ae683f40c7?auto=format&fit=crop&w=1200&q=80',
+  image: '/facilities/ct-scan.jpg',
   stat: '24/7 imaging support with rapid reporting',
 }
 
@@ -17,43 +16,40 @@ const highlights = [
     title: 'Neonatal Intensive Care Unit (NICU & PICU)',
     description:
       'State-of-the-art neonatal and paediatric critical care, with specialist teams offering continuous monitoring, gentle treatment and family-centred support.',
-    image:
-      'https://images.unsplash.com/photo-1517346251845-1f9b94f1a1ea?auto=format&fit=crop&w=1200&q=80',
+    image: '/facilities/nicu-picu.jpg',
     badge: 'Dedicated newborn care',
   },
   {
     title: 'Advanced IVF Lab',
     description:
       'Our IVF laboratory combines meticulous embryology protocols and sterile lab design to support families through every step of fertility treatment.',
-    image:
-      'https://images.unsplash.com/photo-1580281657521-4c2fabe5ed24?auto=format&fit=crop&w=1200&q=80',
+    image: '/facilities/ivf-lab.jpg',
+    imgClass: 'aspect-[3/2]',
     badge: 'Precision reproductive services',
   },
   {
     title: 'Laparoscopic Surgery Centre',
     description:
       'Minimally invasive surgical procedures using advanced laparoscopic equipment, enabling faster recovery times and reduced hospital stays for complex procedures.',
-    image:
-      'https://images.unsplash.com/photo-1516627145497-ae6968895b2e?auto=format&fit=crop&w=1200&q=80',
+    image: '/facilities/laparoscopic-surgery.jpg',
     badge: 'Minimally invasive care',
   },
   {
     title: 'Cardiology & Cardiac Care Unit',
     description:
       'Comprehensive cardiac diagnostics and treatment with advanced monitoring systems, interventional procedures, and expert cardiologists providing specialized patient care.',
-    image:
-      'https://images.unsplash.com/photo-1579154204601-01d82fb6655a?auto=format&fit=crop&w=1200&q=80',
+    image: '/facilities/cardiology-ccu.jpg',
     badge: 'Heart health excellence',
   },
 ]
 
 const technologyGallery = [
-  { title: 'MRI Machine', image: 'https://images.unsplash.com/photo-1581828131847-3c3168a0d911?auto=format&fit=crop&w=900&q=80' },
-  { title: 'Dialysis Unit', image: 'https://images.unsplash.com/photo-1576765607925-e71b0e5f36eb?auto=format&fit=crop&w=900&q=80' },
-  { title: 'Endoscopy Suite', image: 'https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=900&q=80' },
-  { title: 'Neuro Microscope', image: 'https://images.unsplash.com/photo-1510751007277-369e5d431d15?auto=format&fit=crop&w=900&q=80' },
-  { title: 'Lab Diagnostics', image: 'https://images.unsplash.com/photo-1581093588401-3b3d87d3ae3d?auto=format&fit=crop&w=900&q=80' },
-  { title: 'IVF Embryology', image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80' },
+  { title: 'MRI Machine', image: '/facilities/mri-machine.jpg' },
+  { title: 'Dialysis Unit', image: '/facilities/dialysis-unit.jpg' },
+  { title: 'Endoscopy Suite', image: '/facilities/endoscopy-suite.jpg' },
+  { title: 'Neuro Microscope', image: '/facilities/neuro-microscope.jpg' },
+  { title: 'Lab Diagnostics', image: '/facilities/lab-diagnostics.jpg' },
+  { title: 'IVF Embryology', image: '/facilities/ivf-embryology.jpg' },
 ]
 
 export default function MedicalServicesSection() {
@@ -169,7 +165,7 @@ export default function MedicalServicesSection() {
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full object-cover min-h-[340px] transition-transform duration-500 hover:scale-110"
+                    className={`w-full object-cover min-h-[340px] transition-transform duration-500 hover:scale-110 ${item.imgClass ?? ''}`}
                     loading="lazy"
                     decoding="async"
                   />
