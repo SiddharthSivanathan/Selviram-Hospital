@@ -3,9 +3,8 @@ import SectionHeading from '../SectionHeading.jsx'
 
 const chairman = {
   name: 'Dr. Ganesan',
-  designation: 'Chairman & Managing Director',
-  image:
-    'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=900&h=1100&fit=crop&crop=faces&auto=format&q=80',
+  designation: 'Founder',
+  image: '/dr-ganesan.jpg',
   description: `At Selviram Hospital, we believe that quality healthcare should never be a privilege reserved for a few—it is a fundamental right that every individual deserves. This hospital was founded not merely as a healthcare institution, but as a commitment to serve humanity with compassion, dignity, and integrity.
 
 Our vision has always been to bring advanced, affordable, and ethical medical care to the people of Melur and its surrounding villages, especially farmers, daily wage workers, senior citizens, and families who often struggle to access quality healthcare. We believe that financial limitations should never prevent anyone from receiving the best possible treatment.
@@ -16,45 +15,34 @@ While every institution must remain sustainable, our greatest purpose has always
 
 — Dr. Ganesan
 
-Chairman & Managing Director`,
+Founder`,
 }
 
 const board = [
   {
-    name: 'Dr. Meenakshi Ram',
-    designation: 'Vice Chairperson · Obstetrics & Gynaecology',
-    image:
-      'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&h=1000&fit=crop&crop=faces&auto=format&q=80',
+    name: 'Dr. Ganesan G. Ram',
+    designation: 'Proprietor',
+    image: '/leadership/proprietor.jpg',
   },
   {
-    name: 'Dr. Karthik Sundaram',
-    designation: 'Director · Medical Services',
-    image:
-      'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&h=1000&fit=crop&crop=faces&auto=format&q=80',
+    name: 'Dr. Gayathri',
+    designation: 'Managing Director',
+    image: '/leadership/md.jpg',
   },
   {
-    name: 'Dr. Priya Venkatesan',
-    designation: 'Director · Nursing & Patient Care',
-    image:
-      'https://images.unsplash.com/photo-1638202993928-7267aad84c31?w=800&h=1000&fit=crop&crop=faces&auto=format&q=80',
+    name: 'Dr. Vivek',
+    designation: 'Chief Executive Officer',
+    image: '/leadership/ceo.jpg',
   },
   {
-    name: 'Dr. Ravi Krishnamurthy',
-    designation: 'Director · Surgical Services',
-    image:
-      'https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=800&h=1000&fit=crop&crop=faces&auto=format&q=80',
+    name: 'Dr. Karthick',
+    designation: 'Chief Operating Officer',
+    image: '/leadership/coo.jpg',
   },
   {
-    name: 'Dr. Anitha Ramaswamy',
-    designation: 'Director · Diagnostics & Laboratory',
-    image:
-      'https://images.unsplash.com/photo-1594824388853-d0c2b3b4dbc4?w=800&h=1000&fit=crop&crop=faces&auto=format&q=80',
-  },
-  {
-    name: 'Dr. Suresh Nagarajan',
-    designation: 'Director · Emergency & Critical Care',
-    image:
-      'https://images.unsplash.com/photo-1584467735815-f778f274e296?w=800&h=1000&fit=crop&crop=faces&auto=format&q=80',
+    name: 'Mr. Jegadeeshan',
+    designation: 'Chief Financial Officer',
+    image: '/leadership/cfo.jpg',
   },
 ]
 
@@ -107,7 +95,7 @@ export default function BoardOfDirectors() {
                   const isSignatureTitle =
                     i > 0 &&
                     paragraph.length < 50 &&
-                    /Chairman|Director|Managing/i.test(paragraph)
+                    /Chairman|Director|Managing|Founder/i.test(paragraph)
                   if (isSignature) {
                     return (
                       <p
@@ -148,7 +136,7 @@ export default function BoardOfDirectors() {
           </h3>
         </motion.div>
 
-        <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mt-14 flex flex-wrap justify-center gap-6">
           {board.map((member, i) => (
             <motion.article
               key={member.name}
@@ -157,7 +145,7 @@ export default function BoardOfDirectors() {
               viewport={{ once: true, amount: 0.15 }}
               transition={{ delay: i * 0.06, duration: 0.55, ease: 'easeOut' }}
               whileHover={{ y: -6 }}
-              className="group bg-white rounded-3xl overflow-hidden border border-black/[0.05] shadow-card hover:shadow-soft transition-shadow"
+              className="group w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] bg-white rounded-3xl overflow-hidden border border-black/[0.05] shadow-card hover:shadow-soft transition-shadow"
             >
               <div className="aspect-[4/5] overflow-hidden bg-primary/[0.05]">
                 <img
