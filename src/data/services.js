@@ -1,4 +1,4 @@
-export const services = [
+const servicesInOriginalOrder = [
   {
     id: 'consultation',
     title: 'Fertility Consultation',
@@ -479,6 +479,17 @@ export const services = [
     category: 'Diagnostics',
     price: null,
   },
+]
+
+const orthopedicService = servicesInOriginalOrder.find((service) => service.id === 'orthopedic')
+const orderedLastIds = new Set(['iui', 'ivf', 'laparoscopy', 'prenatal'])
+
+export const services = [
+  orthopedicService,
+  ...servicesInOriginalOrder.filter(
+    (service) => service.id !== 'orthopedic' && !orderedLastIds.has(service.id),
+  ),
+  ...servicesInOriginalOrder.filter((service) => orderedLastIds.has(service.id)),
 ]
 
 export const categories = [

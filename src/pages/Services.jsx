@@ -6,6 +6,7 @@ import { ChevronDown, ArrowRight, Phone } from 'lucide-react'
 import PageHero from '../components/PageHero.jsx'
 import SEO from '../seo/SEO.jsx'
 import { services, categories } from '../data/services.js'
+import EditorialSplit from '../components/EditorialSplit.jsx'
 
 function ServiceItem({ service, defaultOpen = false }) {
   const [open, setOpen] = useState(defaultOpen)
@@ -149,6 +150,7 @@ export default function Services() {
           </div>
         </div>
       </section>
+      {activeCat === 'Fertility Treatments' && <EditorialSplit />}
     </motion.div>
   )
 }

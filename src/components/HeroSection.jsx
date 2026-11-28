@@ -175,8 +175,8 @@ export default function HeroSection() {
                   <img
                     src="/hero-image.jpg"
                     alt="Selviram Hospitals building — multi-specialty hospital in Melur, Madurai, Tamil Nadu"
-                    width="1078"
-                    height="1172"
+                    width="758"
+                    height="770"
                     loading="eager"
                     fetchpriority="high"
                     decoding="async"

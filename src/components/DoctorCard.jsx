@@ -38,9 +38,11 @@ export default function DoctorCard({ doctor, index = 0, variant = 'standard' }) 
         {/* Gold hairline */}
         <div className="mt-6 h-px w-12 bg-accent/60 group-hover:w-20 transition-all duration-500" />
 
-        <p className="mt-5 text-sm text-ink/65 leading-relaxed">
-          {doctor.qualifications}
-        </p>
+        {doctor.qualifications && (
+          <p className="mt-5 text-sm text-ink/65 leading-relaxed">
+            {doctor.qualifications}
+          </p>
+        )}
 
         {doctor.tags && doctor.tags.length > 0 && (
           <div className="mt-5 flex flex-wrap gap-1.5">
@@ -56,33 +58,39 @@ export default function DoctorCard({ doctor, index = 0, variant = 'standard' }) 
         )}
 
         {/* Schedule */}
-        <div className="mt-6 pt-6 border-t border-black/[0.06] grid sm:grid-cols-2 gap-4">
-          <div className="flex items-start gap-3">
-            <div className="w-9 h-9 rounded-full bg-primary/[0.06] grid place-items-center text-primary shrink-0">
-              <Calendar className="w-4 h-4" />
-            </div>
-            <div>
-              <div className="text-[10px] uppercase tracking-[0.25em] text-ink/55">Days</div>
-              <div className="text-sm text-ink/85 mt-0.5">{doctor.days}</div>
-            </div>
-          </div>
-          <div className="flex items-start gap-3">
-            <div className="w-9 h-9 rounded-full bg-primary/[0.06] grid place-items-center text-primary shrink-0">
-              <Clock className="w-4 h-4" />
-            </div>
-            <div>
-              <div className="text-[10px] uppercase tracking-[0.25em] text-ink/55">Hours</div>
-              <div className="text-sm text-ink/85 mt-0.5">
-                {doctor.timing}
-                {doctor.verifyTimings && (
-                  <sup className="text-accent ml-0.5" title="Timings may vary — please confirm">
-                    *
-                  </sup>
-                )}
+        {(doctor.days || doctor.timing) && (
+          <div className="mt-6 pt-6 border-t border-black/[0.06] grid sm:grid-cols-2 gap-4">
+            {doctor.days && (
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 rounded-full bg-primary/[0.06] grid place-items-center text-primary shrink-0">
+                  <Calendar className="w-4 h-4" />
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase tracking-[0.25em] text-ink/55">Days</div>
+                  <div className="text-sm text-ink/85 mt-0.5">{doctor.days}</div>
+                </div>
               </div>
-            </div>
+            )}
+            {doctor.timing && (
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 rounded-full bg-primary/[0.06] grid place-items-center text-primary shrink-0">
+                  <Clock className="w-4 h-4" />
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase tracking-[0.25em] text-ink/55">Hours</div>
+                  <div className="text-sm text-ink/85 mt-0.5">
+                    {doctor.timing}
+                    {doctor.verifyTimings && (
+                      <sup className="text-accent ml-0.5" title="Timings may vary — please confirm">
+                        *
+                      </sup>
+                    )}
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
-        </div>
+        )}
 
         {/* Actions */}
         <div className="mt-7 flex flex-wrap items-center gap-4">

@@ -155,7 +155,7 @@ export default function BoardOfDirectors() {
                   height="1000"
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.05]"
+                  className={`w-full h-full object-cover ${member.image === '/leadership/proprietor.jpg' ? 'object-top' : 'object-center'} transition-transform duration-[1.2s] ease-out group-hover:scale-[1.05]`}
                 />
               </div>
               <div className="p-6 md:p-7">

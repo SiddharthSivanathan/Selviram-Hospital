@@ -3,14 +3,6 @@ import { Link } from 'react-router-dom'
 import * as Icons from 'lucide-react'
 import SectionHeading from './SectionHeading.jsx'
 
-const heroFeature = {
-  title: 'CT Scan & Imaging Centre',
-  description:
-    'Our advanced CT Scan and imaging facilities deliver fast, high-resolution diagnostics for precise care across neurology, cardiology and trauma. Every image is supported by experienced radiologists and modern 3D visualization tools.',
-  image: '/facilities/ct-scan.jpg',
-  stat: '24/7 imaging support with rapid reporting',
-}
-
 const highlights = [
   {
     title: 'Neonatal Intensive Care Unit (NICU & PICU)',
@@ -44,7 +36,6 @@ const highlights = [
 ]
 
 const technologyGallery = [
-  { title: 'MRI Machine', image: '/facilities/mri-machine.jpg' },
   { title: 'Dialysis Unit', image: '/facilities/dialysis-unit.jpg' },
   { title: 'Endoscopy Suite', image: '/facilities/endoscopy-suite.jpg' },
   { title: 'Neuro Microscope', image: '/facilities/neuro-microscope.jpg' },
@@ -63,85 +54,6 @@ export default function MedicalServicesSection() {
           description="Premium clinical environments and specialised technology designed to deliver safe, empathetic care from diagnosis through recovery."
           align="left"
         />
-
-        <div className="mt-16 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] items-center">
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.6 }}
-            className="space-y-8"
-          >
-            <motion.div
-              className="max-w-xl"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.5, delay: 0.1 }}
-            >
-              <span className="eyebrow gold-divider">Featured facility</span>
-              <h2 className="display-h2 mt-4 text-primary">{heroFeature.title}</h2>
-              <p className="mt-6 text-ink/70 leading-relaxed text-lg">
-                {heroFeature.description}
-              </p>
-            </motion.div>
-            <motion.div
-              className="grid gap-4 sm:grid-cols-2"
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-            >
-              <motion.div
-                className="rounded-3xl border border-black/[0.08] bg-white p-6 shadow-card"
-                whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(0,0,0,0.1)' }}
-                transition={{ duration: 0.3 }}
-              >
-                <p className="text-[0.8rem] uppercase tracking-[0.28em] text-accent font-semibold">Precision focus</p>
-                <p className="mt-3 text-ink/75 leading-relaxed">Real-time scan interpretation for fast treatment planning.</p>
-              </motion.div>
-              <motion.div
-                className="rounded-3xl border border-black/[0.08] bg-white p-6 shadow-card"
-                whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(0,0,0,0.1)' }}
-                transition={{ duration: 0.3 }}
-              >
-                <p className="text-[0.8rem] uppercase tracking-[0.28em] text-accent font-semibold">Rapid reporting</p>
-                <p className="mt-3 text-ink/75 leading-relaxed">Expert radiologists delivering actionable insights quickly.</p>
-              </motion.div>
-            </motion.div>
-            <motion.div
-              className="rounded-[2rem] bg-primary/5 border border-primary/10 px-6 py-5"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.5, delay: 0.3 }}
-              whileHover={{ backgroundColor: 'rgba(20, 102, 120, 0.08)' }}
-            >
-              <p className="text-sm uppercase tracking-[0.32em] text-accent font-semibold">Always available</p>
-              <p className="mt-3 text-ink/75 text-base leading-relaxed">{heroFeature.stat}</p>
-            </motion.div>
-          </motion.div>
-
-          <motion.div
-            className="relative overflow-hidden rounded-[3rem] bg-slate-100 shadow-soft"
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.6 }}
-          >
-            <img
-              src={heroFeature.image}
-              alt="CT scan unit"
-              className="h-full w-full object-cover min-h-[420px]"
-              loading="lazy"
-              decoding="async"
-            />
-            <div className="absolute bottom-6 left-6 rounded-3xl bg-white/90 border border-black/[0.06] p-5 backdrop-blur">
-              <p className="text-sm uppercase tracking-[0.3em] text-accent font-semibold">Imaging technology</p>
-              <p className="mt-2 text-lg text-primary font-semibold">High-resolution CT scanning</p>
-            </div>
-          </motion.div>
-        </div>
 
         <div className="mt-20 space-y-14">
           {highlights.map((item, index) => (
@@ -251,7 +163,7 @@ export default function MedicalServicesSection() {
           </motion.div>
 
           <motion.div
-            className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-3"
+            className="mt-10 flex flex-wrap justify-center gap-6"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true, amount: 0.2 }}
@@ -265,7 +177,7 @@ export default function MedicalServicesSection() {
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.55 }}
                 whileHover={{ y: -8, scale: 1.02 }}
-                className="group overflow-hidden rounded-[2rem] border border-black/[0.06] bg-white shadow-card cursor-pointer"
+                className="group w-full sm:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)] overflow-hidden rounded-[2rem] border border-black/[0.06] bg-white shadow-card cursor-pointer"
               >
                 <motion.div
                   className="overflow-hidden h-64"
