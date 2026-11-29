@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Star, BadgeCheck } from 'lucide-react'
+import { Star } from 'lucide-react'
 
 export default function ReviewCard({ review, index = 0 }) {
   return (
@@ -33,13 +33,8 @@ export default function ReviewCard({ review, index = 0 }) {
         <div>
           <div className="flex items-center gap-1.5 text-ink font-medium text-sm">
             {review.name}
-            {review.isLocalGuide && (
-              <BadgeCheck className="w-3.5 h-3.5 text-primary" title="Local Guide" />
-            )}
           </div>
-          <div className="text-[11px] text-ink/50">
-            {review.isLocalGuide ? 'Google Local Guide' : 'Verified Patient'}
-          </div>
+          <div className="text-[11px] text-ink/50">Google Review</div>
         </div>
       </div>
     </motion.article>

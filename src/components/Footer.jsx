@@ -194,8 +194,8 @@ export default function Footer() {
             </li>
             <li className="flex gap-3 items-center">
               <Mail className="w-4 h-4 text-accent shrink-0" />
-              <a href="mailto:care@selviramhospitals.in" className="text-white/80 hover:text-accent transition-colors text-[15px]">
-                care@selviramhospitals.in
+              <a href="mailto:selviramhospitals1992@gmail.com" className="text-white/80 hover:text-accent transition-colors text-[15px]">
+                selviramhospitals1992@gmail.com
               </a>
             </li>
             <li className="flex gap-3 items-center">

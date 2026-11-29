@@ -2,9 +2,7 @@ import { motion } from 'framer-motion'
 import SEO from '../seo/SEO.jsx'
 import { reviewsSchema } from '../seo/schemas.js'
 import HeroSection from '../components/HeroSection.jsx'
-import PressStrip from '../components/PressStrip.jsx'
 import ValuesMarquee from '../components/ValuesMarquee.jsx'
-import JourneyTimeline from '../components/JourneyTimeline.jsx'
 import VisitClosingBanner from '../components/VisitClosingBanner.jsx'
 import FAQ from '../components/FAQ.jsx'
 
@@ -18,11 +16,8 @@ export default function Home() {
     >
       <SEO schemas={[reviewsSchema()]} />
       <HeroSection />
-      <PressStrip />
 
       <ValuesMarquee />
-
-      <JourneyTimeline />
 
       <FAQ />
 

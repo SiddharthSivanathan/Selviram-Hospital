@@ -34,7 +34,7 @@ export const SITE = {
   phoneDisplay: '',
   // phone intentionally empty — canonical number shown only in navigation bar
   phoneSecondary: '',
-  email: 'care@selviramhospitals.in',
+  email: 'selviramhospitals1992@gmail.com',
   openingHours: 'Mo-Su 00:00-23:59', // 24/7
   language: 'en-IN',
   locale: 'en_IN',
@@ -97,7 +97,7 @@ export const PAGES = {
   '/services': {
     title: 'Medical Services · Fertility, Surgery & More | Selviram Hospitals',
     description:
-      'Comprehensive medical services at Selviram Hospitals, Melur — fertility (IUI, IVF), laparoscopy, general surgery, orthopaedics, prenatal care and a community OPD from ₹100.',
+      'Comprehensive medical services at Selviram Hospitals, Melur — fertility (IUI, IVF), laparoscopy, general surgery, orthopaedics, prenatal care and a community Orthopaedic OPD.',
     keywords: [
       'medical services Melur',
       'IVF Melur',
@@ -134,9 +134,9 @@ export const PAGES = {
     ],
   },
   '/reviews': {
-    title: 'Patient Reviews · 4.8★ on Google | Selviram Hospitals, Melur',
+    title: 'Patient Reviews · 5.0★ on Google | Selviram Hospitals, Melur',
     description:
-      '13 verified Google reviews · 4.8 average. Read what families across Melur and Madurai say about their experience at Selviram Hospitals.',
+      '19 Google reviews · 5.0 average. Read what families across Melur and Madurai say about their experience at Selviram Hospitals.',
     keywords: [
       'Selviram Hospitals reviews',
       'best hospital reviews Melur',

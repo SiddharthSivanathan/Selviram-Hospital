@@ -15,7 +15,7 @@ const points = [
   {
     icon: Coins,
     title: 'Affordable Treatment',
-    text: 'Honest pricing with no hidden costs. Orthopedic consults from just ₹100 — premium care that stays accessible.',
+    text: 'Honest pricing with no hidden costs — premium care that stays accessible.',
   },
 ]
 

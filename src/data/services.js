@@ -82,18 +82,18 @@ const servicesInOriginalOrder = [
   {
     id: 'orthopedic',
     title: 'Orthopedic Care',
-    short: 'Specialist orthopedic consultation — accessible at just ₹100.',
+    short: 'Specialist orthopedic consultation for bone, joint and spine concerns.',
     description:
       'A community-first orthopedic clinic for bone, joint and spine concerns. From sports injuries to age-related arthritis, our specialists offer evidence-based care without the premium tag.',
     whatToExpect: [
-      'Consultation from ₹100 only',
+      'Orthopedic consultation',
       'Digital X-ray & diagnostics',
       'Physiotherapy referrals',
       'Joint & spine sub-specialty care',
     ],
     icon: 'Bone',
     category: 'Orthopedics',
-    price: '₹100',
+    price: null,
   },
   {
     id: 'icu',
@@ -113,10 +113,10 @@ const servicesInOriginalOrder = [
   },
   {
     id: 'dialysis',
-    title: 'Dialysis (Nadi Dialysis Centre)',
+    title: 'Dialysis (Dialysis Centre)',
     short: 'Comfortable, supervised dialysis with a Nephrology safety net.',
     description:
-      'Our in-house Nadi Dialysis Centre offers scheduled haemodialysis sessions in a clean, calm setting — backed by Dr. P. Vathisaliyan and a trained renal nursing team. Suitable for chronic kidney disease patients and acute renal failure stabilisation.',
+      'Our in-house i have noticed sDialysis Centre offers scheduled haemodialysis sessions in a clean, calm setting — backed by Dr. P. Vathisaliyan and a trained renal nursing team. Suitable for chronic kidney disease patients and acute renal failure stabilisation.',
     whatToExpect: [
       'Single-use, sterile dialysis kits',
       'Pre-session nephrology review',

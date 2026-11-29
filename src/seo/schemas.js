@@ -89,7 +89,6 @@ export function hospitalSchema() {
     telephone: SITE.phone,
     email: SITE.email,
     foundingDate: SITE.founded,
-    priceRange: '₹₹',
     address: {
       '@type': 'PostalAddress',
       streetAddress: SITE.address.streetAddress,
@@ -223,17 +222,16 @@ export function reviewsSchema() {
       bestRating: 5,
       worstRating: 1,
     },
-    review: reviews.map((r) => ({
+    review: reviews.map((review) => ({
       '@type': 'Review',
       reviewRating: {
         '@type': 'Rating',
-        ratingValue: r.rating,
+        ratingValue: review.rating,
         bestRating: 5,
         worstRating: 1,
       },
-      author: { '@type': 'Person', name: r.name },
-      reviewBody: r.text,
-      datePublished: '2026-01-01',
+      author: { '@type': 'Person', name: review.name },
+      reviewBody: review.text,
     })),
   }
 }

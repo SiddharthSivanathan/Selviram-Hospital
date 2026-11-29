@@ -7,6 +7,7 @@ import PageHero from '../components/PageHero.jsx'
 import SEO from '../seo/SEO.jsx'
 import { services, categories } from '../data/services.js'
 import EditorialSplit from '../components/EditorialSplit.jsx'
+import JourneyTimeline from '../components/JourneyTimeline.jsx'
 
 function ServiceItem({ service, defaultOpen = false }) {
   const [open, setOpen] = useState(defaultOpen)
@@ -150,7 +151,12 @@ export default function Services() {
           </div>
         </div>
       </section>
-      {activeCat === 'Fertility Treatments' && <EditorialSplit />}
+      {activeCat === 'Fertility Treatments' && (
+        <>
+          <EditorialSplit />
+          <JourneyTimeline />
+        </>
+      )}
     </motion.div>
   )
 }

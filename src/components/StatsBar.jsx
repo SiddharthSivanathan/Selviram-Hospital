@@ -1,8 +1,9 @@
 import { motion } from 'framer-motion'
+import { reviewSummary } from '../data/reviews.js'
 
 const stats = [
-  { value: '4.8', sup: '★', label: 'Google Rating' },
-  { value: '13', sup: '+', label: 'Happy Families' },
+  { value: reviewSummary.average.toFixed(1), sup: '★', label: 'Google Rating' },
+  { value: String(reviewSummary.total), sup: '', label: 'Google Reviews' },
   { value: '24', sup: '/7', label: 'Always Available' },
   { value: '100', sup: '%', label: 'Patient-First' },
 ]

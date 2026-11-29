@@ -26,13 +26,10 @@ export const faqs = [
     q: 'Which medical specialties are available at the hospital?',
     a: 'We offer Fertility & Gynaecology, Orthopaedics, General Surgery & Urology, Surgical Gastroenterology, Cardiology, Neurology, Pulmonology, Dermatology, Psychiatry, Nephrology and ENT.',
   },
-  {
-    q: 'Do I need a referral to see Dr. Gayathiri?',
-    a: 'No — anyone can walk in or contact our reception via the contact page. Initial consultations are unhurried and confidential.',
-  },
+    
   {
     q: 'What is the cost of treatment at Selviram?',
-    a: 'We follow honest, transparent pricing — your treatment estimate is shared in writing before anything begins. Our Orthopaedic OPD is intentionally priced at ₹100 to remain accessible to the community.',
+    a: 'We follow honest, transparent pricing — your treatment estimate is shared in writing before anything begins. Our Orthopaedic OPD is designed to remain accessible to the community.',
   },
   {
     q: 'How long does a typical fertility journey take here?',

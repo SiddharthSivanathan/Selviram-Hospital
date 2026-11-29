@@ -13,7 +13,7 @@ const reasons = [
   },
   {
     t: 'Transparent, ethical pricing.',
-    d: 'No upselling, no surprise charges — and an Orthopedic OPD priced at just ₹100 for the community.',
+    d: 'No upselling, no surprise charges — and an Orthopedic OPD designed for the community.',
   },
   {
     t: 'Calm, considered architecture.',

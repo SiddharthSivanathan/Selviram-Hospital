@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { Star, ArrowRight, ArrowDown, Phone } from 'lucide-react'
+import { reviewSummary } from '../data/reviews.js'
 
 function GoldRule({ className = '' }) {
   return (
@@ -107,7 +108,7 @@ export default function HeroSection() {
               transition={{ delay: 1.15, duration: 0.6 }}
               className="mt-5 font-display italic text-ink/55"
             >
-              — Under the care of Dr. Gayathiri
+             
             </motion.p>
 
             <motion.div
@@ -142,14 +143,16 @@ export default function HeroSection() {
                     <Star key={i} className="w-3.5 h-3.5 fill-accent text-accent" />
                   ))}
                 </span>
-                <span className="font-display text-lg text-primary">4.8</span>
+                <span className="font-display text-lg text-primary">
+                  {reviewSummary.average.toFixed(1)}
+                </span>
                 <span className="text-[11px] uppercase tracking-[0.25em] text-ink/55">
                   on Google
                 </span>
               </div>
               <span className="hidden sm:block w-px h-4 bg-ink/15" />
               <span className="text-[11px] uppercase tracking-[0.25em] text-ink/55">
-                13 verified families
+                {reviewSummary.total} Google reviews
               </span>
               <span className="hidden sm:block w-px h-4 bg-ink/15" />
               <span className="text-[11px] uppercase tracking-[0.25em] text-ink/55">
@@ -216,7 +219,7 @@ export default function HeroSection() {
                 </div>
               </div>
 
-              {/* Single floating refined testimonial */}
+              {/* Google reviews link */}
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -229,13 +232,13 @@ export default function HeroSection() {
                   ))}
                 </div>
                 <p className="text-sm text-ink/80 font-display italic leading-snug">
-                  "Gentle, sincere, deeply patient-focused."
+                  "ICU staff were attentive and caring. The team explained things clearly."
                 </p>
                 <div className="mt-3 pt-3 border-t border-black/[0.06] flex items-center justify-between">
                   <span className="text-[10px] text-ink/55 tracking-[0.2em] uppercase">
-                    Verified · Google
+                    Google Review
                   </span>
-                  <span className="font-display text-xs text-accent italic">— A.R.</span>
+                  <span className="font-display text-xs text-accent italic">— Anonymous</span>
                 </div>
               </motion.div>
             </div>
@@ -255,7 +258,6 @@ export default function HeroSection() {
           >
             Scroll <ArrowDown className="w-3 h-3" />
           </motion.span>
-          <span>A Boutique Fertility Studio</span>
         </div>
       </div>
     </section>

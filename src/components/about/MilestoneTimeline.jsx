@@ -28,7 +28,7 @@ const milestones = [
     chapter: 'Round-the-Clock Care',
     icon: HeartPulse,
     title: '24-hour emergency reception',
-    text: 'Patient demand from surrounding villages drove a permanent shift to 24/7 staffing. Nadi Dialysis Centre and a community Orthopaedic OPD priced at ₹100 are added the same year.',
+    text: 'Patient demand from surrounding villages drove a permanent shift to 24/7 staffing. Nadi Dialysis Centre and a community Orthopaedic OPD are added the same year.',
   },
   {
     year: '2025',

@@ -7,6 +7,10 @@ const values = [
   'Holistic Wellness',
   'Open 24 Hours',
   'Transparent Pricing',
+  'Orthopedic Care',
+  'Intensive Care Unit',
+  'Dialysis Centre',
+  'Emergency Ward',
 ]
 
 function Star() {

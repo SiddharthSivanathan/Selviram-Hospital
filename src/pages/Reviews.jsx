@@ -47,9 +47,9 @@ export default function Reviews() {
             </div>
             <div className="md:col-span-2 text-center md:text-left">
               <h3 className="font-display text-2xl md:text-3xl text-ink/85">
-                "Patients consistently describe Dr. Gayathiri as
-                <em className="text-accent not-italic"> gentle, sincere </em>
-                and deeply patient-focused."
+                "Families praise the attentive care,
+                <em className="text-accent not-italic"> clear communication </em>
+                and kindness of our doctors, nurses and staff."
               </h3>
               <a
                 href="https://www.google.com/maps?q=Selviram+Hospitals+Melur"
@@ -66,11 +66,10 @@ export default function Reviews() {
 
       <section className="section">
         <div className="container-narrow">
-          {/* Masonry-style multi column */}
           <div className="columns-1 md:columns-2 lg:columns-3 gap-6 [column-fill:_balance]">
-            {reviews.map((r, i) => (
-              <div key={r.name} className="mb-6 break-inside-avoid">
-                <ReviewCard review={r} index={i} />
+            {reviews.map((review, index) => (
+              <div key={review.name} className="mb-6 break-inside-avoid">
+                <ReviewCard review={review} index={index} />
               </div>
             ))}
           </div>

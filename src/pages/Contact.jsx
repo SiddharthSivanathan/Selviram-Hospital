@@ -23,8 +23,8 @@ const contactPoints = [
   {
     icon: Mail,
     title: 'Email',
-    line: 'care@selviramhospitals.in',
-    href: 'mailto:care@selviramhospitals.in',
+    line: 'selviramhospitals1992@gmail.com',
+    href: 'mailto:selviramhospitals1992@gmail.com',
     action: 'Send Email',
   },
   {
@@ -124,10 +124,10 @@ export default function Contact() {
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="btn-gold">Contact Reception</Link>
               <a
-                href="mailto:care@selviramhospitals.in"
+                href="mailto:selviramhospitals1992@gmail.com"
                 className="inline-flex items-center gap-2 text-white/85 border-b border-white/30 pb-1 hover:text-accent hover:border-accent transition-colors"
               >
-                Or email care@selviramhospitals.in
+                Or email selviramhospitals1992@gmail.com
               </a>
             </div>
           </div>
