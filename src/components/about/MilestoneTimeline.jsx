@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Sparkles, Stethoscope, Building2, HeartPulse, Users, Telescope } from 'lucide-react'
+import { Sparkles, Stethoscope, Building2, HeartPulse, Users, Activity, Baby, ShieldCheck, Telescope } from 'lucide-react'
 
 const milestones = [
   {
@@ -8,6 +8,8 @@ const milestones = [
     icon: Sparkles,
     title: 'Dr. Latha Ganesan establishes Selviram Hospitals',
     text: 'A single consulting room on Alagar Kovil Road, Melur. The brief: unhurried, ethical fertility care that didn\'t require families to travel to Madurai or Chennai for hope.',
+    image: '/leadership/founder-portrait.jpg',
+    imageAlt: 'Dr. Latha Ganesan, founder of Selviram Hospitals',
   },
   {
     year: '2016',
@@ -35,7 +37,38 @@ const milestones = [
     chapter: 'A Team of Twelve',
     icon: Users,
     title: 'Eleven specialties · twelve senior consultants',
-    text: 'Cardiology, Neurology, Pulmonology, Gastroenterology, Psychiatry, Nephrology, Dermatology and ENT visiting clinics established — a true multi-specialty hospital, still led from the same Melur address.',
+    text: 'Cardiology, Neurology, Pulmonology, Gastroenterology, Psychiatry, Nephrology, Dermatology and ENT visiting clinics established. Pediatrics, Neonatology and Neurosurgery services are also added — a true multi-specialty hospital, still led from the same Melur address.',
+  },
+  {
+    year: '2025',
+    chapter: 'Advanced Critical Care',
+    icon: Activity,
+    title: 'State-of-the-art Level III ICU',
+    points: [
+      'State-of-the-art, Level III intensive care services',
+      '24/7 ICU care with 1:1:1 patient-nurse support',
+      'Critical care supervised by senior consultants',
+    ],
+  },
+  {
+    year: '2026',
+    chapter: 'Empanelled for CMCHIS',
+    icon: ShieldCheck,
+    title: 'Expanded access through CMCHIS',
+    points: [
+      'Nephrology',
+      'Urology',
+      'Neurology',
+      'Orthopaedics',
+      'Obstetrics & Gynaecology',
+    ],
+  },
+  {
+    year: '2026',
+    chapter: 'Specialist Children’s Care',
+    icon: Baby,
+    title: 'State-of-the-art NICU and PICU',
+    text: 'Advanced neonatal and paediatric critical care services delivered by experienced Pediatricians and Neonatologists in association with Bubbles Children’s Hospital, Madurai.',
   },
   {
     year: '2030',
@@ -65,7 +98,7 @@ export default function MilestoneTimeline() {
             From <em className="italic text-accent font-medium">1996</em>, to today, to the years ahead.
           </h2>
           <p className="mt-6 text-ink/65 text-lg leading-relaxed">
-            Six chapters of a quietly ambitious hospital — written one careful patient at a time.
+            Eight chapters of a quietly ambitious hospital — written one careful patient at a time.
           </p>
         </motion.div>
 
@@ -79,7 +112,7 @@ export default function MilestoneTimeline() {
               const left = i % 2 === 0
               return (
                 <motion.div
-                  key={m.year}
+                  key={`${m.year}-${i}`}
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.3 }}
@@ -109,10 +142,33 @@ export default function MilestoneTimeline() {
                         <h3 className="font-display text-2xl md:text-[1.6rem] text-primary mt-3 leading-tight">
                           {m.title}
                         </h3>
-                        <p className="mt-3 text-ink/65 leading-relaxed">{m.text}</p>
+                        {m.points ? (
+                          <ul className="mt-3 space-y-1.5 text-ink/65 leading-relaxed">
+                            {m.points.map((point) => (
+                              <li key={point} className="flex items-start justify-end gap-2">
+                                <span>{point}</span>
+                                <span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent shrink-0" />
+                              </li>
+                            ))}
+                          </ul>
+                        ) : (
+                          <p className="mt-3 text-ink/65 leading-relaxed">{m.text}</p>
+                        )}
                       </div>
                       <div className="col-span-2" />
-                      <div className="col-span-5" />
+                      <div className="col-span-5 flex justify-center">
+                        {m.image && (
+                          <img
+                            src={m.image}
+                            alt={m.imageAlt}
+                            width="1200"
+                            height="1500"
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full max-w-[15rem] aspect-[4/5] rounded-3xl object-cover object-top shadow-soft border border-black/[0.05]"
+                          />
+                        )}
+                      </div>
                     </>
                   ) : (
                     <>
@@ -126,7 +182,18 @@ export default function MilestoneTimeline() {
                         <h3 className="font-display text-2xl md:text-[1.6rem] text-primary mt-3 leading-tight">
                           {m.title}
                         </h3>
-                        <p className="mt-3 text-ink/65 leading-relaxed">{m.text}</p>
+                        {m.points ? (
+                          <ul className="mt-3 space-y-1.5 text-ink/65 leading-relaxed">
+                            {m.points.map((point) => (
+                              <li key={point} className="flex items-start gap-2">
+                                <span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent shrink-0" />
+                                <span>{point}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        ) : (
+                          <p className="mt-3 text-ink/65 leading-relaxed">{m.text}</p>
+                        )}
                       </div>
                     </>
                   )}
@@ -140,7 +207,7 @@ export default function MilestoneTimeline() {
         <div className="lg:hidden space-y-10">
           {milestones.map((m, i) => (
             <motion.div
-              key={m.year}
+              key={`${m.year}-${i}`}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -169,7 +236,29 @@ export default function MilestoneTimeline() {
                 <h3 className="font-display text-xl text-primary mt-2 leading-tight">
                   {m.title}
                 </h3>
-                <p className="mt-2 text-sm text-ink/65 leading-relaxed">{m.text}</p>
+                {m.points ? (
+                  <ul className="mt-2 space-y-1.5 text-sm text-ink/65 leading-relaxed">
+                    {m.points.map((point) => (
+                      <li key={point} className="flex items-start gap-2">
+                        <span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent shrink-0" />
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="mt-2 text-sm text-ink/65 leading-relaxed">{m.text}</p>
+                )}
+                {m.image && (
+                  <img
+                    src={m.image}
+                    alt={m.imageAlt}
+                    width="1200"
+                    height="1500"
+                    loading="lazy"
+                    decoding="async"
+                    className="lg:hidden mt-4 w-full max-w-[16rem] aspect-[4/5] rounded-2xl object-cover object-top shadow-card border border-black/[0.05]"
+                  />
+                )}
               </div>
             </motion.div>
           ))}

@@ -5,6 +5,7 @@ import HeroSection from '../components/HeroSection.jsx'
 import ValuesMarquee from '../components/ValuesMarquee.jsx'
 import VisitClosingBanner from '../components/VisitClosingBanner.jsx'
 import FAQ from '../components/FAQ.jsx'
+import SpecialtyTree from '../components/SpecialtyTree.jsx'
 
 export default function Home() {
   return (
@@ -18,6 +19,8 @@ export default function Home() {
       <HeroSection />
 
       <ValuesMarquee />
+
+      <SpecialtyTree />
 
       <FAQ />
 

@@ -5,26 +5,56 @@ import SectionHeading from './SectionHeading.jsx'
 
 const highlights = [
   {
+    title: 'IVF & Fertility Care',
+    description:
+      'Advanced IVF and assisted reproductive care with a dedicated embryology laboratory, personalised treatment protocols and continuous support throughout the fertility journey.',
+    image: '/facilities/ivf-lab.jpg',
+    imgClass: 'aspect-[3/2]',
+    badge: 'Reproductive medicine',
+  },
+  {
+    title: 'Gynaecology & Women’s Health',
+    description:
+      'Comprehensive gynaecological care for preventive health, fertility support, pregnancy care and minimally invasive surgery at every stage of a woman’s life.',
+    image: '/facilities/laparoscopic-surgery.jpg',
+    badge: 'Women’s care',
+  },
+  {
     title: 'Neonatal Intensive Care Unit (NICU & PICU)',
     description:
       'State-of-the-art neonatal and paediatric critical care, with specialist teams offering continuous monitoring, gentle treatment and family-centred support.',
     image: '/facilities/nicu-picu.jpg',
     badge: 'Dedicated newborn care',
+    partnerLogo: '/facilities/bubbles-childrens-hospital.png',
+    partnerName: 'Bubbles Children’s Hospital, Madurai',
   },
   {
-    title: 'Advanced IVF Lab',
+    title: 'Orthopaedic Care',
     description:
-      'Our IVF laboratory combines meticulous embryology protocols and sterile lab design to support families through every step of fertility treatment.',
-    image: '/facilities/ivf-lab.jpg',
-    imgClass: 'aspect-[3/2]',
-    badge: 'Precision reproductive services',
+      'Specialist care for bones, joints and spine conditions, including fractures, sports injuries, arthritis and joint replacement, supported by digital imaging and rehabilitation.',
+    image: '/facilities/ct-scan.jpg',
+    badge: 'Bone & joint care',
   },
   {
-    title: 'Laparoscopic Surgery Centre',
+    title: 'Nephrology & Dialysis',
     description:
-      'Minimally invasive surgical procedures using advanced laparoscopic equipment, enabling faster recovery times and reduced hospital stays for complex procedures.',
-    image: '/facilities/laparoscopic-surgery.jpg',
-    badge: 'Minimally invasive care',
+      'Consultation and supervised haemodialysis care for kidney disease, supported by experienced nephrology specialists and trained renal nursing teams.',
+    image: '/facilities/dialysis-unit.jpg',
+    badge: 'Kidney care',
+  },
+  {
+    title: 'Urology',
+    description:
+      'Medical and surgical care for kidney, bladder, urinary tract and male reproductive conditions, including stone disease and minimally invasive urological procedures.',
+    image: '/facilities/endoscopy-suite.jpg',
+    badge: 'Urinary tract care',
+  },
+  {
+    title: 'Neurosurgery',
+    description:
+      'Specialist surgical assessment and care for neurological trauma, spinal conditions and complex brain disorders, supported by advanced imaging and a multidisciplinary team.',
+    image: '/facilities/neuro-microscope.jpg',
+    badge: 'Brain & spine surgery',
   },
   {
     title: 'Cardiology & Cardiac Care Unit',
@@ -36,10 +66,8 @@ const highlights = [
 ]
 
 const technologyGallery = [
-  { title: 'Dialysis Unit', image: '/facilities/dialysis-unit.jpg' },
-  { title: 'Endoscopy Suite', image: '/facilities/endoscopy-suite.jpg' },
-  { title: 'Neuro Microscope', image: '/facilities/neuro-microscope.jpg' },
-  { title: 'Lab Diagnostics', image: '/facilities/lab-diagnostics.jpg' },
+  { title: 'MRI Imaging', image: '/facilities/mri-machine.jpg' },
+  { title: 'Laboratory Diagnostics', image: '/facilities/lab-diagnostics.jpg' },
   { title: 'IVF Embryology', image: '/facilities/ivf-embryology.jpg' },
 ]
 
@@ -77,7 +105,7 @@ export default function MedicalServicesSection() {
                   <img
                     src={item.image}
                     alt={item.title}
-                    className={`w-full object-cover min-h-[340px] transition-transform duration-500 hover:scale-110 ${item.imgClass ?? ''}`}
+                    className={`w-full aspect-[3/2] object-cover transition-transform duration-500 hover:scale-110 ${item.imgClass ?? ''}`}
                     loading="lazy"
                     decoding="async"
                   />
@@ -117,6 +145,30 @@ export default function MedicalServicesSection() {
                 >
                   {item.description}
                 </motion.p>
+                {item.partnerLogo && (
+                  <div className="relative isolate overflow-hidden rounded-2xl border border-sky-200/70 bg-gradient-to-br from-white via-sky-50/80 to-pink-50/70 p-5 sm:p-6">
+                    <span aria-hidden className="absolute -right-3 -top-5 -z-10 h-24 w-24 rounded-full border border-sky-300/50" />
+                    <span aria-hidden className="absolute right-10 top-8 -z-10 h-3 w-3 rounded-full bg-pink-300/50" />
+                    <span aria-hidden className="absolute bottom-3 right-20 -z-10 h-5 w-5 rounded-full bg-sky-200/60" />
+                    <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                      <div>
+                        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary/65">
+                          In association with
+                        </p>
+                        <p className="mt-1 font-display text-lg text-primary">
+                          {item.partnerName}
+                        </p>
+                      </div>
+                      <img
+                        src={item.partnerLogo}
+                        alt={`${item.partnerName} logo`}
+                        className="h-auto w-48 max-w-full object-contain sm:w-52"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                  </div>
+                )}
                 <motion.div
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}

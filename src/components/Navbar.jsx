@@ -49,10 +49,11 @@ export default function Navbar() {
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
             Open 24 Hours · Walk-ins Welcome
           </span>
-          <span className="flex items-center gap-6">
-            <a href="tel:+918668190464" className="hover:text-accent transition-colors">8668190464 / 8489449900</a>
+          <span className="flex items-center gap-4">
+            <a href="tel:+919514074745" className="hover:text-accent transition-colors">24/7 Emergency: 9514074745</a>
+            <a href="tel:+919514174745" className="hover:text-accent transition-colors">Ambulance: 9514174745</a>
             <span className="text-white/40">·</span>
-              <span>294/301, Alagar Kovil Rd, Melur</span>
+              <span className="hidden xl:inline">294/301, Alagar Kovil Rd, Melur</span>
           </span>
         </div>
       </div>
@@ -68,17 +69,19 @@ export default function Navbar() {
         }`}
       >
         <div className="container-wide flex items-center justify-between h-20 md:h-24">
-          <Link to="/" className="flex items-center gap-3 group">
-            <img
-              src="/selviram-logo.png"
-              alt="Selviram Hospitals logo"
-              width="400"
-              height="400"
-              loading="eager"
-              decoding="async"
-              className="h-16 md:h-20 w-auto object-contain group-hover:scale-[1.03] transition-transform select-none"
-              draggable={false}
-            />
+          <Link to="/" className="flex items-center gap-3 shrink-0 group">
+            <span className="h-16 md:h-24 w-16 md:w-24 lg:w-36 shrink-0 overflow-hidden flex items-center justify-center">
+              <img
+                src="/selviram-logo.png"
+                alt="Selviram Hospitals logo"
+                width="400"
+                height="400"
+                loading="eager"
+                decoding="async"
+                className="h-16 md:h-24 lg:h-40 w-auto max-w-none object-contain group-hover:scale-[1.03] transition-transform select-none"
+                draggable={false}
+              />
+            </span>
             <div className="hidden sm:block leading-tight border-l border-black/[0.1] pl-3">
               <div className="font-label text-[9px] tracking-[0.4em] text-accent uppercase">
                 Est. 1996
@@ -89,7 +92,7 @@ export default function Navbar() {
             </div>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-10">
+          <nav className="hidden xl:flex flex-1 items-center justify-center gap-6 mx-4">
             {links.map((l) => (
               <NavLink
                 key={l.to}
@@ -115,16 +118,20 @@ export default function Navbar() {
             ))}
           </nav>
 
-          <div className="hidden md:flex items-center gap-3">
-            <a href="tel:+918489449900" className="btn-primary !py-2.5 !px-5 text-sm group">
-              <Phone className="w-3.5 h-3.5" />
-              Call 084894 49900
+          <div className="hidden xl:flex items-center justify-end gap-3 shrink-0 ml-auto">
+            <a href="tel:+919514174745" className="inline-flex items-center gap-2 text-sm font-medium text-primary whitespace-nowrap border-b border-accent/40 pb-1 pr-0">
+              <span>Ambulance</span>
+              <span>9514174745</span>
+            </a>
+            <a href="tel:+919514074745" className="btn-primary !gap-1.5 !py-2 !px-3 text-xs whitespace-nowrap group">
+              <Phone className="w-3 h-3" />
+              24/7 Emergency: 9514074745
             </a>
           </div>
 
           <button
             onClick={() => setOpen((v) => !v)}
-            className="md:hidden p-2 -mr-2 text-primary"
+            className="xl:hidden p-2 -mr-2 ml-auto text-primary"
             aria-label="Toggle menu"
           >
             {open ? <X size={26} /> : <Menu size={26} />}
@@ -138,7 +145,7 @@ export default function Navbar() {
               animate={{ height: 'auto', opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: 0.3 }}
-              className="md:hidden overflow-hidden bg-ivory border-t border-black/[0.05]"
+              className="xl:hidden overflow-hidden bg-ivory border-t border-black/[0.05]"
             >
               <div className="container-wide py-6 flex flex-col gap-1">
                 {links.map((l) => (
@@ -154,12 +161,12 @@ export default function Navbar() {
                     {l.label}
                   </NavLink>
                 ))}
-                <a href="tel:+918489449900" className="btn-primary mt-5 self-start">
+                <a href="tel:+919514074745" className="btn-primary mt-5 self-start">
                   <Phone className="w-4 h-4" />
-                  Call 084894 49900
+                  24/7 Emergency: 9514074745
                 </a>
-                <a href="tel:+918668190464" className="flex items-center gap-2 text-ink/70 mt-3 px-2">
-                  <Phone size={16} /> 8668190464 / 8489449900
+                <a href="tel:+919514174745" className="flex items-center gap-2 text-ink/70 mt-3 px-2">
+                  <Phone size={16} /> Ambulance: 9514174745
                 </a>
               </div>
             </motion.div>

@@ -12,7 +12,7 @@ export default function DoctorCard({ doctor, index = 0, variant = 'standard' }) 
       viewport={{ once: true, amount: 0.15 }}
       transition={{ delay: index * 0.06, duration: 0.55, ease: 'easeOut' }}
       whileHover={{ y: -6 }}
-      className="relative bg-white rounded-3xl border border-black/[0.05] overflow-hidden hover:shadow-soft transition-shadow group"
+      className="relative h-full bg-white rounded-3xl border border-black/[0.05] overflow-hidden hover:shadow-soft transition-shadow group"
     >
       {/* Editorial number watermark */}
       <span className="absolute top-6 right-7 font-display text-5xl text-accent/15 leading-none select-none">
