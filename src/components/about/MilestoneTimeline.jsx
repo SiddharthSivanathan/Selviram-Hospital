@@ -30,7 +30,7 @@ const milestones = [
     chapter: 'Round-the-Clock Care',
     icon: HeartPulse,
     title: '24-hour emergency reception',
-    text: 'Patient demand from surrounding villages drove a permanent shift to 24/7 staffing. Nadi Dialysis Centre and a community Orthopaedic OPD are added the same year.',
+    text: 'Patient demand from surrounding villages drove a permanent shift to 24/7 staffing, headed by Dr. Sultan, Senior Emergency Physician. Nadi Dialysis Centre and a community Orthopaedic OPD are added the same year.',
   },
   {
     year: '2025',
@@ -47,7 +47,7 @@ const milestones = [
     points: [
       'State-of-the-art, Level III intensive care services',
       '24/7 ICU care with 1:1:1 patient-nurse support',
-      'Critical care supervised by senior consultants',
+      'Dr. Ramji, Chief Intensivist & Head of the Anaesthesia Department',
     ],
   },
   {
@@ -68,7 +68,7 @@ const milestones = [
     chapter: 'Specialist Children’s Care',
     icon: Baby,
     title: 'State-of-the-art NICU and PICU',
-    text: 'Advanced neonatal and paediatric critical care services delivered by experienced Pediatricians and Neonatologists in association with Bubbles Children’s Hospital, Madurai.',
+    text: 'Advanced neonatal and paediatric critical care led by Dr. Naresh, Senior Consultant Pediatrician and Neonatologist, as Chief of NICU & PICU, in association with Bubbles Children’s Hospital, Madurai.',
   },
   {
     year: '2030',

@@ -100,7 +100,7 @@ const servicesInOriginalOrder = [
     title: 'Intensive Care Unit (ICU)',
     short: 'Round-the-clock critical care for life-threatening conditions.',
     description:
-      'A fully equipped Intensive Care Unit staffed 24/7 by experienced critical care nurses and on-call specialists. Designed for patients requiring continuous monitoring and life-support after surgery, trauma or acute medical events.',
+      'A fully equipped Intensive Care Unit led by Dr. Ramji, Chief Intensivist & Head of the Anaesthesia Department, staffed 24/7 by experienced critical care nurses and on-call specialists. Designed for patients requiring continuous monitoring and life-support after surgery, trauma or acute medical events.',
     whatToExpect: [
       'Multi-parameter cardiac & respiratory monitoring',
       'Ventilator and oxygen support',
@@ -116,7 +116,7 @@ const servicesInOriginalOrder = [
     title: 'Dialysis (Dialysis Centre)',
     short: 'Comfortable, supervised dialysis with a Nephrology safety net.',
     description:
-      'Our in-house i have noticed sDialysis Centre offers scheduled haemodialysis sessions in a clean, calm setting — backed by Dr. P. Vathisaliyan and a trained renal nursing team. Suitable for chronic kidney disease patients and acute renal failure stabilisation.',
+      'Our in-house i have noticed sDialysis Centre offers scheduled haemodialysis sessions in a clean, calm setting — backed by Dr. P. Vathsalyan and a trained renal nursing team. Suitable for chronic kidney disease patients and acute renal failure stabilisation.',
     whatToExpect: [
       'Single-use, sterile dialysis kits',
       'Pre-session nephrology review',
@@ -132,7 +132,7 @@ const servicesInOriginalOrder = [
     title: 'Emergency Ward',
     short: 'A dedicated emergency reception that never closes.',
     description:
-      'A 24/7 emergency ward with rapid triage, on-call multi-specialty consultants and ambulance coordination. From road-traffic injuries to cardiac events and obstetric emergencies — we stabilise first, talk costs later.',
+      'A 24/7 emergency ward led by Dr. Sultan, Senior Emergency Physician and Head of Emergency & Casualty, with rapid triage, on-call multi-specialty consultants and ambulance coordination. From road-traffic injuries to cardiac events and obstetric emergencies — we stabilise first, talk costs later.',
     whatToExpect: [
       'Triage within minutes of arrival',
       'On-call specialists across 11 disciplines',

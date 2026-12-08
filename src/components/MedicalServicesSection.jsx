@@ -22,7 +22,7 @@ const highlights = [
   {
     title: 'Neonatal Intensive Care Unit (NICU & PICU)',
     description:
-      'State-of-the-art neonatal and paediatric critical care, with specialist teams offering continuous monitoring, gentle treatment and family-centred support.',
+      'State-of-the-art neonatal and paediatric critical care led by Dr. Naresh, Senior Consultant Pediatrician and Neonatologist, as Chief of NICU & PICU, with continuous monitoring, gentle treatment and family-centred support.',
     image: '/facilities/nicu-picu.jpg',
     badge: 'Dedicated newborn care',
     partnerLogo: '/facilities/bubbles-childrens-hospital.png',
