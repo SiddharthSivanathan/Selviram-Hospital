@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Sparkles, Stethoscope, Building2, HeartPulse, Users, Activity, Baby, ShieldCheck, Telescope } from 'lucide-react'
+import { Sparkles, Stethoscope, Building2, HeartPulse, Users, Activity, Baby, ShieldCheck, Telescope, Droplets } from 'lucide-react'
 
 const milestones = [
   {
@@ -41,6 +41,18 @@ const milestones = [
   },
   {
     year: '2025',
+    month: 'July',
+    chapter: 'Dialysis Excellence',
+    icon: Droplets,
+    title: 'Highest-standard dialysis unit',
+    points: [
+      'Highest-standard dialysis services',
+      'On par with metro-city standards',
+      'Established 12 senior consultants across 11 specialties by 2025',
+    ],
+  },
+  {
+    year: '2025',
     chapter: 'Advanced Critical Care',
     icon: Activity,
     title: 'State-of-the-art Level III ICU',
@@ -65,10 +77,33 @@ const milestones = [
   },
   {
     year: '2026',
+    chapter: 'Advanced Urology',
+    icon: Stethoscope,
+    title: 'Thulium laser technology deployed',
+    text: 'Thulium laser technology is deployed in the Urology department for the first time.',
+  },
+  {
+    year: '2026',
+    month: 'August',
+    chapter: 'Specialist Respiratory Care',
+    icon: Activity,
+    title: 'Interventional Pulmonology department inaugurated',
+    text: 'The Interventional Pulmonology department is inaugurated, making advanced respiratory interventional care available in Madurai for the first time.',
+  },
+  {
+    year: '2026',
     chapter: 'Specialist Children’s Care',
     icon: Baby,
     title: 'State-of-the-art NICU and PICU',
     text: 'Advanced neonatal and paediatric critical care led by Dr. Naresh, Senior Consultant Pediatrician and Neonatologist, as Chief of NICU & PICU, in association with Bubbles Children’s Hospital, Madurai.',
+  },
+  {
+    year: '2026',
+    month: 'December',
+    chapter: 'Advanced Gastroenterology',
+    icon: Stethoscope,
+    title: 'Medical Gastroenterology department inaugurated',
+    text: 'The Department of Medical Gastroenterology is inaugurated with a ₹40 lakh Olympus endoscopy system.',
   },
   {
     year: '2030',
@@ -98,7 +133,7 @@ export default function MilestoneTimeline() {
             From <em className="italic text-accent font-medium">1996</em>, to today, to the years ahead.
           </h2>
           <p className="mt-6 text-ink/65 text-lg leading-relaxed">
-            Eight chapters of a quietly ambitious hospital — written one careful patient at a time.
+            Nine chapters of a quietly ambitious hospital — written one careful patient at a time.
           </p>
         </motion.div>
 
@@ -128,7 +163,12 @@ export default function MilestoneTimeline() {
                           : 'bg-white text-primary border-black/[0.05]'
                       }`}
                     >
-                      {m.year}
+                      {m.month ? (
+                        <div className="flex flex-col items-center leading-none">
+                          <span className="mb-1 text-[9px] uppercase tracking-[0.12em] text-accent">{m.month}</span>
+                          <span>{m.year}</span>
+                        </div>
+                      ) : m.year}
                     </div>
                   </div>
 
@@ -222,7 +262,12 @@ export default function MilestoneTimeline() {
                       : 'bg-white text-primary border-black/[0.05]'
                   }`}
                 >
-                  {m.year}
+                  {m.month ? (
+                    <div className="flex flex-col items-center leading-none">
+                      <span className="mb-1 text-[8px] uppercase tracking-[0.08em] text-accent">{m.month}</span>
+                      <span>{m.year}</span>
+                    </div>
+                  ) : m.year}
                 </div>
                 {i < milestones.length - 1 && (
                   <div className="flex-1 w-px bg-accent/30 my-3 min-h-[40px]" />

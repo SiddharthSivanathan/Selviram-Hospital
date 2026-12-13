@@ -7,6 +7,9 @@ const specialties = [
   { name: 'Urology', icon: Icons.Activity },
   { name: 'Neurosurgery', icon: Icons.Brain },
   { name: 'Cardiology', icon: Icons.HeartPulse },
+  { name: 'Fertility', icon: Icons.Baby },
+  { name: 'Interventional Pulmonology', icon: Icons.Wind },
+  { name: 'Medical Gastroenterology', icon: Icons.Stethoscope },
 ]
 
 export default function SpecialtyTree() {
@@ -43,10 +46,10 @@ export default function SpecialtyTree() {
           </motion.div>
 
           <div aria-hidden="true" className="mx-auto hidden h-8 w-px bg-accent/50 lg:block" />
-          <div className="relative mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-0 lg:grid-cols-5 lg:gap-5 lg:pt-8">
+          <div className="relative mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-0 lg:grid-cols-4 lg:gap-5 lg:pt-8">
             <div
               aria-hidden="true"
-              className="absolute left-[10%] right-[10%] top-0 hidden h-px bg-accent/50 lg:block"
+              className="absolute left-[12.5%] right-[12.5%] top-0 hidden h-px bg-accent/50 lg:block"
             />
             {specialties.map(({ name, icon: Icon }, index) => (
               <motion.div

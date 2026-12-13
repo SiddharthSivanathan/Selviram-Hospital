@@ -4,7 +4,7 @@
 // Number 12 remains intentionally blank in the original source.
 // `verifyTimings: true` => small * footnote rendered next to timings.
 
-export const doctors = [
+const doctorRoster = [
   {
     id: 'ganesan',
     no: '01',
@@ -37,7 +37,7 @@ export const doctors = [
   {
     id: 'gayathiri',
     no: '03',
-    name: 'Dr. Gayathiri',
+    name: 'Dr. Gayathri',
     role: 'Fertility Specialist',
     designation: 'Senior Consultant — Fertility & Laparoscopy',
     qualifications: 'MBBS · MS (OG) · DGO',
@@ -54,7 +54,7 @@ export const doctors = [
   {
     id: 'divya-bhagya',
     no: '04',
-    name: 'Dr. A. Divya Bagya',
+    name: 'Dr. Divya Bhagya',
     role: 'Visiting Specialist',
     designation: 'Diabetologist',
     qualifications: 'MBBS · MD · F.Diab · FDFM',
@@ -81,7 +81,7 @@ export const doctors = [
   {
     id: 'ranjith-mahadevan',
     no: '05',
-    name: 'Dr. Ranjith Mahadevan',
+    name: 'Dr. Ramjith',
     role: 'Senior Consultant',
     designation: 'General Surgeon & Urologist',
     qualifications: 'MBBS · MS (General Surgery) · DNB (Urology)',
@@ -121,7 +121,7 @@ export const doctors = [
   {
     id: 'suriyakanth',
     no: '08',
-    name: 'Dr. Suriyakanth',
+    name: 'Dr. Suryakant',
     role: 'Visiting Specialist',
     designation: 'Cardiologist',
     qualifications: 'MD · DNB (Cardiology)',
@@ -200,7 +200,7 @@ export const doctors = [
   {
     id: 'gokul',
     no: '16',
-    name: 'Dr. Gokul',
+    name: 'Dr. Gokul Vignesh',
     role: 'Visiting Specialist',
     designation: 'Pulmonologist',
     qualifications: '',
@@ -226,7 +226,7 @@ export const doctors = [
   {
     id: 'vignesh',
     no: '19',
-    name: 'Dr. K. Vignesh',
+    name: 'Dr. Vignesh',
     role: 'Visiting Specialist',
     designation: 'Neurologist',
     qualifications: 'MD · DM (Neuro) · DrNB (Neuro)',
@@ -239,9 +239,9 @@ export const doctors = [
   {
     id: 'aashis-kumar',
     no: '20',
-    name: 'Dr. Aashis Kumar',
-    role: 'On-Call Specialist',
-    designation: 'General Surgeon',
+    name: 'Dr. Ashish',
+    role: 'Consultant',
+    designation: 'Consultant General Surgeon',
     qualifications: '',
     speciality: 'Surgery',
     category: 'Surgery',
@@ -252,7 +252,7 @@ export const doctors = [
   {
     id: 'venkata-prasanna',
     no: '21',
-    name: 'Dr. Venkata Prasanna',
+    name: 'Dr. Prasanna Venkatesh',
     role: 'On-Call Specialist',
     designation: 'Vascular & Endovascular Surgeon',
     qualifications: '',
@@ -288,7 +288,126 @@ export const doctors = [
     timing: '04:00 PM – 06:00 PM',
     tags: ['Asthma', 'COPD', 'Sleep Medicine'],
   },
+  {
+    id: 'krishna-kumar',
+    no: '10',
+    name: 'Dr. Krishna Kumar',
+    role: 'Interventional Medical Gastroenterologist',
+    designation: 'Interventional Medical Gastroenterologist',
+    qualifications: '',
+    speciality: 'Medical Gastroenterology',
+    category: 'Medicine',
+    days: '',
+    timing: '',
+    tags: [],
+  },
+  {
+    id: 'naresh-kana',
+    no: '11',
+    name: 'Dr. Naresh Kana',
+    role: 'Chairman — Bubbles Children Hospital',
+    designation: 'Chairman — Bubbles Children Hospital · Head of Pediatrics',
+    qualifications: '',
+    speciality: 'Pediatrics',
+    category: 'Medicine',
+    days: '',
+    timing: '',
+    tags: ['Pediatrics', 'Chairman', 'Bubbles Children Hospital'],
+  },
+  {
+    id: 'karthika',
+    no: '12',
+    name: 'Dr. Karthika',
+    role: 'Visiting Specialist',
+    designation: 'Paediatrician',
+    qualifications: '',
+    speciality: 'Paediatrics',
+    category: 'Medicine',
+    days: '',
+    timing: '',
+    tags: ['Paediatrics'],
+  },
+  {
+    id: 'prabha-karan',
+    no: '15',
+    name: 'Dr. Prabha Karan',
+    role: 'Visiting Specialist',
+    designation: 'Cardiologist',
+    qualifications: '',
+    speciality: 'Cardiology',
+    category: 'Medicine',
+    days: '',
+    timing: '',
+    tags: ['Cardiology'],
+  },
+  {
+    id: 'thanga-pragasam',
+    no: '18',
+    name: 'Dr. Thanga Pragasam',
+    role: 'Visiting Specialist',
+    designation: 'ENT Surgeon',
+    qualifications: '',
+    speciality: 'ENT',
+    category: 'Medicine',
+    days: '',
+    timing: '',
+    tags: ['Ear & Sinus', 'ENT Surgery'],
+  },
+  {
+    id: 'kavin',
+    no: '21',
+    name: 'Dr. Kavin',
+    role: 'On-Call Specialist',
+    designation: 'Specialist',
+    qualifications: '',
+    speciality: 'Specialist',
+    category: 'Medicine',
+    days: '',
+    timing: '',
+    tags: [],
+  },
 ]
+
+const requestedOrderIds = [
+  'ganesan',
+  'ganesan-g-ram',
+  'gayathiri',
+  'rami',
+  'sulthan-khalifa',
+  'divya-bhagya',
+  'gokul',
+  'vathsalyan',
+  'ranjith-mahadevan',
+  'krishna-kumar',
+  'naresh-kana',
+  'karthika',
+  'geetha',
+  'suriyakanth',
+  'prabha-karan',
+  'vignesh',
+  'venkata-prasanna',
+  'thanga-pragasam',
+  'kamal',
+  'aashis-kumar',
+  'kavin',
+]
+
+const requestedDoctors = requestedOrderIds
+  .map((id) => doctorRoster.find((doctor) => doctor.id === id))
+  .filter(Boolean)
+  .map((doctor, index) => ({
+    ...doctor,
+    no: String(index + 1).padStart(2, '0'),
+  }))
+
+const additionalDoctors = doctorRoster
+  .filter((doctor) => !requestedOrderIds.includes(doctor.id))
+  .map((doctor, index) => ({
+    ...doctor,
+    no: String(requestedDoctors.length + index + 1).padStart(2, '0'),
+  }))
+
+export const doctors = [...requestedDoctors, ...additionalDoctors]
 
 export const doctorCategories = ['Surgery', 'Medicine', 'Fertility']
 

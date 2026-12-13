@@ -337,7 +337,7 @@ const servicesInOriginalOrder = [
   },
   {
     id: 'joint-replacement',
-    title: 'Bone & Joint Replacement Surgery',
+    title: 'Robotic Bone & Joint Replacement Surgery',
     short: 'Joint replacement care for pain relief, mobility and long-term quality of life.',
     description:
       'Precision surgical support for knees, hips and other joints when conservative care is no longer enough for pain and mobility limitation.',
@@ -346,22 +346,6 @@ const servicesInOriginalOrder = [
       'Structured surgical planning',
       'Recovery and rehabilitation coordination',
       'Long-term follow-up and support',
-    ],
-    icon: 'Bone',
-    category: 'Specialty Surgery',
-    price: null,
-  },
-  {
-    id: 'fracture-surgery',
-    title: 'Fracture Surgery',
-    short: 'Skilled surgical care for complex fractures and trauma-related bone injuries.',
-    description:
-      'Focused fracture management for displaced, complex or high-impact injuries, with attention to alignment, healing and recovery.',
-    whatToExpect: [
-      'Accurate fracture assessment',
-      'Personalised operative planning',
-      'Post-surgical monitoring and recovery',
-      'Rehabilitation support where needed',
     ],
     icon: 'Bone',
     category: 'Specialty Surgery',
@@ -396,22 +380,6 @@ const servicesInOriginalOrder = [
       'Long-term monitoring support',
     ],
     icon: 'Scissors',
-    category: 'Specialty Surgery',
-    price: null,
-  },
-  {
-    id: 'organ-transplant',
-    title: 'Organ Transplant Surgery',
-    short: 'Coordinated transplant support for selected patients with specialist oversight.',
-    description:
-      'A carefully coordinated transplant pathway for suitable candidates, with multidisciplinary review and supportive medical management.',
-    whatToExpect: [
-      'Comprehensive evaluation and counselling',
-      'Multidisciplinary planning',
-      'Care coordination across specialists',
-      'Supportive follow-up and recovery planning',
-    ],
-    icon: 'HeartPulse',
     category: 'Specialty Surgery',
     price: null,
   },
