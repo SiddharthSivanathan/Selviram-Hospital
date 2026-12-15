@@ -12,7 +12,7 @@ export const SITE = {
     'Selviram Hospitals, Melur — a multi-specialty hospital in Madurai District, Tamil Nadu. 13 senior specialists across fertility, surgery, cardiology, neurology and more. Open 24 hours.',
   shortDescription:
     'Multi-specialty hospital in Melur, Madurai — 24/7 emergency care, fertility, surgery, cardiology and more.',
-  founded: '1996',
+  founded: '1992',
   // Address (single source of NAP)
   address: {
     streetAddress: '294/301, Alagar Kovil Road',
@@ -81,7 +81,7 @@ export const PAGES = {
   '/about': {
     title: 'About Selviram Hospitals · Trusted Healthcare in Melur, Madurai',
     description:
-      'Founded in 1996, Selviram Hospitals is a senior-led multi-specialty hospital in Melur, Tamil Nadu. Learn our story, values and accreditations.',
+      'Founded in 1992, Selviram Hospitals is a senior-led multi-specialty hospital in Melur, Tamil Nadu. Learn our story, values and accreditations.',
     keywords: [
       'about Selviram Hospitals',
       'trusted hospital Melur',

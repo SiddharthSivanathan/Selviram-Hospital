@@ -3,8 +3,6 @@ const values = [
   'Modern Reproductive Medicine',
   'Ethical Practice',
   'Personalised Protocols',
-  'Boutique Hospital',
-  'Holistic Wellness',
   'Open 24 Hours',
   'Transparent Pricing',
   'Orthopedic Care',

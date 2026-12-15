@@ -21,7 +21,12 @@ export default function DoctorCard({ doctor, index = 0, variant = 'standard' }) 
 
       <div className={`relative ${isCompact ? 'p-7' : 'p-8 md:p-9'}`}>
         <div className="flex items-start gap-6">
-          <DoctorMedallion name={doctor.name} size={isCompact ? 'md' : 'lg'} />
+          <DoctorMedallion
+            name={doctor.name}
+            image={doctor.image}
+            imagePosition={doctor.imagePosition}
+            size={isCompact ? 'md' : 'lg'}
+          />
           <div className="min-w-0 flex-1 pt-1">
             <span className="font-label uppercase tracking-[0.3em] text-[10px] text-accent">
               {doctor.role}

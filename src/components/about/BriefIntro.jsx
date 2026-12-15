@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { Calendar, MapPin, Stethoscope, ShieldCheck } from 'lucide-react'
 
 const pills = [
-  { icon: Calendar, label: 'Established 1996', sub: 'Serving Since 1996' },
+  { icon: Calendar, label: 'Established 1992', sub: 'Serving Since 1992' },
   { icon: MapPin, label: 'Melur · Madurai District', sub: 'Tamil Nadu, India' },
   { icon: Stethoscope, label: 'Multi-Specialty Hospital', sub: 'Complete Healthcare Under One Roof' },
   { icon: ShieldCheck, label: '24 Hours · Every Day', sub: 'Emergency & Inpatient Care' },
@@ -40,7 +40,7 @@ export default function BriefIntro() {
               <strong className="text-primary font-medium">Selviram Hospitals</strong> began with a simple question — why should the families of Melur, the surrounding villages and the wider Madurai District travel to a distant city for medical care that should rightfully be available at home.
             </p>
             <p>
-              The hospital opened in 1996 as a small consultancy, led by a team that believed clinical seriousness and small-town warmth were not opposing values. The work, from the start, was patient by patient — listening before prescribing, examining before recommending, charging only what was fair.
+              Selviram Hospitals traces its beginnings to 1992, when Dr. Latha Ganesan began her gynaecology practice in Melur. She built the practice around careful listening, ethical treatment and accessible specialist care for families.
             </p>
             <p>
               As trust grew, the institution grew with it. Operation theatres followed, then inpatient wards, then a 24-hour emergency reception. In-house diagnostics meant families no longer spent their evenings collecting reports from three different addresses. Senior consultants joined, one at a time, across <em className="italic">Orthopaedics, Cardiology, Neurology, Gastroenterology, Nephrology, General Surgery, ENT, Psychiatry, Obstetrics &amp; Gynaecology, Paediatrics and Anaesthesiology</em> — alongside our specialty wing, the <em className="italic">Diksha Fertility &amp; Laparoscopy Center</em>.

@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 
 const stats = [
-  { value: '30+', sup: '', label: 'Years of Care', sub: 'Serving Since 1996' },
+  { value: '30+', sup: '', label: 'Years of Care', sub: 'Serving Since 1992' },
   { value: 'Expert', sup: '', label: 'Medical Team', sub: 'Comprehensive Healthcare Services' },
   { value: '24×7', sup: '', label: 'Emergency Care', sub: 'Emergency, ICU & Inpatient Services' },
   { value: 'Google', sup: '', label: 'Patient Reviews', sub: 'Based on Google Reviews' },

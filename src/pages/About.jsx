@@ -29,7 +29,7 @@ export default function About() {
       <SEO />
 
       <PageHero
-        eyebrow="Our Story · Est. 1996"
+        eyebrow="Our Story · Est. 1992"
         title="Where small-town care"
         highlight="became serious medicine."
         description="The story of Selviram Hospitals — from a single consultancy in Melur to a trusted multi-specialty hospital serving families across the region."

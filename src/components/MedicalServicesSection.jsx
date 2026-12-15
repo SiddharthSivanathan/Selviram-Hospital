@@ -105,7 +105,6 @@ const highlights = [
 ]
 
 const technologyGallery = [
-  { title: 'MRI Imaging', image: '/facilities/mri-machine.jpg' },
   { title: 'Laboratory Diagnostics', image: '/facilities/lab-diagnostics.jpg' },
   { title: 'IVF Embryology', image: '/facilities/ivf-embryology.jpg' },
 ]

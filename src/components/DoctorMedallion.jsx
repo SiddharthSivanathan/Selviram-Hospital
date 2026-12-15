@@ -1,6 +1,4 @@
-// Elegant initials medallion — used as deliberate placeholder until real
-// portraits are supplied. Gold initials inset on a teal field with a
-// lotus mark below, framed by a thin gold hairline ring.
+// Gold-framed doctor portrait or initials medallion.
 
 function initials(name) {
   const cleaned = name
@@ -16,7 +14,13 @@ function initials(name) {
   return (first + last).toUpperCase()
 }
 
-export default function DoctorMedallion({ name, size = 'md', tone = 'dark' }) {
+export default function DoctorMedallion({
+  name,
+  image,
+  imagePosition,
+  size = 'md',
+  tone = 'dark',
+}) {
   const sizes = {
     sm: 'w-16 h-16 text-lg',
     md: 'w-24 h-24 text-2xl',
@@ -36,30 +40,38 @@ export default function DoctorMedallion({ name, size = 'md', tone = 'dark' }) {
       <div
         className={`relative w-full h-full rounded-full overflow-hidden grid place-items-center font-display ${baseClasses}`}
       >
-        {/* subtle radial sheen */}
-        <span
-          aria-hidden
-          className="absolute inset-0 bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.18),transparent_55%)]"
-        />
-        {/* gold inner thread */}
-        <span
-          aria-hidden
-          className="absolute inset-2 rounded-full border border-accent/25"
-        />
-        <span className="relative tracking-wide italic">
-          {initials(name)}
-        </span>
-        {/* tiny lotus mark */}
-        <svg
-          aria-hidden
-          viewBox="0 0 48 48"
-          className="absolute bottom-2 left-1/2 -translate-x-1/2 w-4 h-4 opacity-70"
-        >
-          <path
-            d="M24 14c1.5 4.5 4.5 7.5 7.5 9-3 1.5-6 4.5-7.5 9-1.5-4.5-4.5-7.5-7.5-9 3-1.5 6-4.5 7.5-9z"
-            fill="currentColor"
+        {image ? (
+          <img
+            src={image}
+            alt={`${name} portrait`}
+            className="absolute inset-0 h-full w-full object-cover"
+            style={imagePosition ? { objectPosition: imagePosition } : undefined}
+            loading="lazy"
+            decoding="async"
           />
-        </svg>
+        ) : (
+          <>
+            <span
+              aria-hidden
+              className="absolute inset-0 bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.18),transparent_55%)]"
+            />
+            <span
+              aria-hidden
+              className="absolute inset-2 rounded-full border border-accent/25"
+            />
+            <span className="relative tracking-wide italic">{initials(name)}</span>
+            <svg
+              aria-hidden
+              viewBox="0 0 48 48"
+              className="absolute bottom-2 left-1/2 -translate-x-1/2 w-4 h-4 opacity-70"
+            >
+              <path
+                d="M24 14c1.5 4.5 4.5 7.5 7.5 9-3 1.5-6 4.5-7.5 9-1.5-4.5-4.5-7.5-7.5-9 3-1.5 6-4.5 7.5-9z"
+                fill="currentColor"
+              />
+            </svg>
+          </>
+        )}
       </div>
     </div>
   )

@@ -128,28 +128,13 @@ const servicesInOriginalOrder = [
     price: null,
   },
   {
-    id: 'emergency-ward',
-    title: 'Emergency Ward',
-    short: 'A dedicated emergency reception that never closes.',
-    description:
-      'A 24/7 emergency ward led by Dr. Sultan, Senior Emergency Physician and Head of Emergency & Casualty, with rapid triage, on-call multi-specialty consultants and ambulance coordination. From road-traffic injuries to cardiac events and obstetric emergencies — we stabilise first, talk costs later.',
-    whatToExpect: [
-      'Triage within minutes of arrival',
-      'On-call specialists across 11 disciplines',
-      'Ambulance dispatch available on-site',
-      'Direct transfer to ICU when required',
-    ],
-    icon: 'Siren',
-    category: 'Critical Care',
-    price: null,
-  },
-  {
     id: 'midnight-clinic',
-    title: 'Midnight Clinic',
+    title: 'Iravu Clinic',
     short: 'A late-night OPD for families who simply cannot wait till morning.',
     description:
-      'Our Midnight Clinic runs from 10:00 PM to 2:00 AM, every day, to handle non-emergency consultations for working families, shift workers and parents of young children — when the rest of the town is closed but the question cannot wait.',
+      'Our Iravu Clinic runs from 10:00 PM to 2:00 AM, every day, to handle non-emergency consultations for working families, shift workers and parents of young children — when the rest of the town is closed but the question cannot wait.',
     whatToExpect: [
+      'Introduced at Selviram Hospitals in the presence of Director Ameer Sultan',
       'Walk-in friendly, no prior booking needed',
       'General medicine + paediatric cover',
       'Pharmacy and basic diagnostics open',
@@ -161,14 +146,15 @@ const servicesInOriginalOrder = [
   },
   {
     id: 'poison-control',
-    title: 'Poison Control & Emergency Care',
-    short: 'Immediate response for poisoning, bites and other urgent toxic exposure cases.',
+    title: 'Poison Control, Emergency & Trauma Care',
+    short: 'Urgent care for poisoning, bites, toxic exposure and trauma injuries.',
     description:
-      'A focused emergency pathway for suspected poisoning, animal bites, chemical exposure and other time-sensitive incidents, supported by rapid triage and specialist coordination.',
+      'A focused emergency pathway for suspected poisoning, animal bites, chemical exposure and trauma injuries, supported by rapid triage, initial stabilisation, imaging and specialist coordination.',
     whatToExpect: [
-      'Rapid triage and stabilisation',
+      'Rapid triage and initial trauma stabilisation',
       'Immediate toxicology guidance',
-      'Coordinated emergency transfer if needed',
+      'Coordination with imaging and relevant specialists',
+      'Referral or transfer planning when required',
       'Supportive family communication at every step',
     ],
     icon: 'ShieldCheck',
@@ -337,7 +323,7 @@ const servicesInOriginalOrder = [
   },
   {
     id: 'joint-replacement',
-    title: 'Robotic Bone & Joint Replacement Surgery',
+    title: 'Bone & Joint Replacement Surgery',
     short: 'Joint replacement care for pain relief, mobility and long-term quality of life.',
     description:
       'Precision surgical support for knees, hips and other joints when conservative care is no longer enough for pain and mobility limitation.',

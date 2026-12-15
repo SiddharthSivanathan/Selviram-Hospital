@@ -84,7 +84,7 @@ export default function Navbar() {
             </span>
             <div className="hidden sm:block leading-tight border-l border-black/[0.1] pl-3">
               <div className="font-label text-[9px] tracking-[0.4em] text-accent uppercase">
-                Est. 1996
+                Est. 1992
               </div>
               <div className="font-display italic text-primary text-sm mt-0.5">
                 Care You Deserve

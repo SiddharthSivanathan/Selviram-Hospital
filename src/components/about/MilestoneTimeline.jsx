@@ -3,13 +3,26 @@ import { Sparkles, Stethoscope, Building2, HeartPulse, Users, Activity, Baby, Sh
 
 const milestones = [
   {
-    year: '1996',
+    year: '1992',
     chapter: 'The Beginning',
     icon: Sparkles,
     title: 'Dr. Latha Ganesan establishes Selviram Hospitals',
-    text: 'A single consulting room on Alagar Kovil Road, Melur. The brief: unhurried, ethical fertility care that didn\'t require families to travel to Madurai or Chennai for hope.',
+    text: 'Dr. Latha Ganesan begins her gynaecology practice with essential clinical equipment and a commitment to unhurried, ethical fertility care—bringing specialist support closer to families in Melur.',
     image: '/leadership/founder-portrait.jpg',
     imageAlt: 'Dr. Latha Ganesan, founder of Selviram Hospitals',
+  },
+  {
+    year: '1996',
+    chapter: 'Orthopaedic Care Begins',
+    icon: Stethoscope,
+    title: 'Dr. Ganesan leads Selviram’s orthopaedic services',
+    points: [
+      'Dr. Ganesan began leading orthopaedic care at Selviram Hospital in 1996.',
+      'Specialist assessment and treatment for a wide range of bone and joint conditions.',
+      'A patient-centred approach focused on quality care and positive outcomes.',
+    ],
+    image: '/doctors/dr-ganesan.jpeg',
+    imageAlt: 'Dr. Ganesan, orthopaedic specialist at Selviram Hospitals',
   },
   {
     year: '2016',
@@ -30,7 +43,7 @@ const milestones = [
     chapter: 'Round-the-Clock Care',
     icon: HeartPulse,
     title: '24-hour emergency reception',
-    text: 'Patient demand from surrounding villages drove a permanent shift to 24/7 staffing, headed by Dr. Sultan, Senior Emergency Physician. Nadi Dialysis Centre and a community Orthopaedic OPD are added the same year.',
+    text: 'Patient demand from surrounding villages drove a permanent shift to 24/7 staffing, headed by Dr. Sulthan Khalifa, Senior Emergency Physician. Nadi Dialysis Centre and a community Orthopaedic OPD are added the same year.',
   },
   {
     year: '2025',
@@ -81,6 +94,8 @@ const milestones = [
     icon: Stethoscope,
     title: 'Thulium laser technology deployed',
     text: 'Thulium laser technology is deployed in the Urology department for the first time.',
+    image: '/facilities/thulium-laser-system.png',
+    imageAlt: 'Thulium laser system used for urology procedures',
   },
   {
     year: '2026',
@@ -130,7 +145,7 @@ export default function MilestoneTimeline() {
         >
           <span className="num-label">N° 02</span>
           <h2 className="display-h2 text-primary mt-3 leading-tight text-balance">
-            From <em className="italic text-accent font-medium">1996</em>, to today, to the years ahead.
+            From <em className="italic text-accent font-medium">1992</em>, to today, to the years ahead.
           </h2>
           <p className="mt-6 text-ink/65 text-lg leading-relaxed">
             Nine chapters of a quietly ambitious hospital — written one careful patient at a time.
@@ -212,7 +227,19 @@ export default function MilestoneTimeline() {
                     </>
                   ) : (
                     <>
-                      <div className="col-span-5" />
+                      <div className="col-span-5 flex justify-center">
+                        {m.image && (
+                          <img
+                            src={m.image}
+                            alt={m.imageAlt}
+                            width="1200"
+                            height="1500"
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full max-w-[15rem] aspect-[4/5] rounded-3xl object-cover object-top shadow-soft border border-black/[0.05]"
+                          />
+                        )}
+                      </div>
                       <div className="col-span-2" />
                       <div className="col-span-5 pl-12">
                         <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-accent font-medium">

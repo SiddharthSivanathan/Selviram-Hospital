@@ -107,16 +107,7 @@ export default function Footer() {
       {/* Main grid */}
       <div className="relative container-narrow pt-16 pb-12 grid md:grid-cols-12 gap-12">
         <div className="md:col-span-5">
-          <div className="mb-7 relative inline-block">
-            {/* Soft warm halo — gives the colored logo presence on dark teal without a hard container */}
-            <div
-              aria-hidden
-              className="absolute inset-0 -m-8 rounded-full blur-2xl pointer-events-none"
-              style={{
-                background:
-                  'radial-gradient(circle, rgba(250,247,242,0.22), rgba(201,147,58,0.10) 50%, transparent 75%)',
-              }}
-            />
+          <div className="mb-7 inline-flex">
             <img
               src="/selviram-logo.png"
               alt="Selviram Hospitals logo"
@@ -124,11 +115,7 @@ export default function Footer() {
               height="400"
               loading="lazy"
               decoding="async"
-              className="relative h-24 md:h-28 lg:h-32 w-auto object-contain select-none"
-              style={{
-                filter:
-                  'brightness(1.25) contrast(1.05) saturate(1.15) drop-shadow(0 8px 22px rgba(0, 0, 0, 0.35))',
-              }}
+              className="h-40 w-40 object-contain select-none md:h-44 md:w-44 lg:h-48 lg:w-48"
               draggable={false}
             />
           </div>
