@@ -66,43 +66,6 @@ export default function DoctorsGrid() {
           .
         </p>
 
-        <motion.section
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.55 }}
-          className="mt-16"
-          aria-labelledby="duty-medical-officer-heading"
-        >
-          <div className="relative overflow-hidden rounded-[2rem] border border-primary/10 bg-primary px-7 py-8 text-white shadow-soft md:px-10">
-            <div aria-hidden="true" className="absolute -right-20 -top-24 h-64 w-64 rounded-full border border-white/10" />
-            <div aria-hidden="true" className="absolute right-16 -top-10 h-28 w-28 rounded-full border border-accent/30" />
-
-            <div className="relative flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-              <div>
-                <span className="font-label uppercase tracking-[0.35em] text-[10px] text-accent-200">
-                  Duty Medical Officer
-                </span>
-                <h2
-                  id="duty-medical-officer-heading"
-                  className="mt-2 font-display text-3xl text-white md:text-4xl"
-                >
-                  Dr. Yashika
-                </h2>
-                <p className="mt-2 text-sm text-white/70">Emergency and 24-hour medical support</p>
-              </div>
-
-              <div className="flex flex-wrap gap-3">
-                <span className="rounded-full border border-white/15 bg-white/[0.08] px-4 py-2 text-xs font-medium text-white">
-                  Every Day
-                </span>
-                <span className="rounded-full border border-accent/40 bg-accent/15 px-4 py-2 text-xs font-medium text-accent-100">
-                  24 Hours
-                </span>
-              </div>
-            </div>
-          </div>
-        </motion.section>
       </div>
     </section>
   )

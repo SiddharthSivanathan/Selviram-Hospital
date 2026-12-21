@@ -377,6 +377,19 @@ const doctorRoster = [
     timing: '',
     tags: [],
   },
+  {
+    id: 'yashika',
+    no: '22',
+    name: 'Dr. Yashika',
+    role: 'Consultant',
+    designation: 'Emergency & Critical Care Physician',
+    qualifications: 'MBBS',
+    speciality: 'Emergency & Critical Care',
+    category: 'Medicine',
+    days: 'Every Day',
+    timing: '24 Hours · 24/7',
+    tags: [],
+  },
 ]
 
 const requestedOrderIds = [

@@ -107,18 +107,28 @@ export default function Footer() {
       {/* Main grid */}
       <div className="relative container-narrow pt-16 pb-12 grid md:grid-cols-12 gap-12">
         <div className="md:col-span-5">
-          <div className="mb-7 inline-flex">
-            <img
-              src="/selviram-logo.png"
-              alt="Selviram Hospitals logo"
-              width="400"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              className="h-40 w-40 object-contain select-none md:h-44 md:w-44 lg:h-48 lg:w-48"
-              draggable={false}
-            />
-          </div>
+          <Link to="/" className="mb-7 flex items-center gap-4 group">
+            <span className="h-32 w-32 shrink-0 overflow-hidden rounded-2xl bg-white p-1 shadow-soft flex items-center justify-center md:h-36 md:w-36 lg:h-40 lg:w-40">
+              <img
+                src="/selviram-logo.png"
+                alt="Selviram Hospitals logo"
+                width="400"
+                height="400"
+                loading="lazy"
+                decoding="async"
+                className="h-[115%] w-[115%] max-w-none object-contain select-none group-hover:scale-[1.03] transition-transform"
+                draggable={false}
+              />
+            </span>
+            <div className="max-w-44 leading-tight border-l border-white/25 pl-4">
+              <div className="font-label text-[11px] tracking-[0.38em] text-accent uppercase md:text-xs">
+                Est. 1992
+              </div>
+              <div className="font-display italic text-white text-lg mt-1 md:text-xl">
+                Care You Deserve
+              </div>
+            </div>
+          </Link>
           <p className="text-white/65 leading-[1.8] max-w-md text-[15px]">
             A multi-specialty hospital in Melur, Tamil Nadu — pairing senior
             specialists across fertility, surgery, cardiology, neurology and more
